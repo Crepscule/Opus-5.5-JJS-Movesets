@@ -34,6 +34,8 @@ def expand(skills: list) -> list:
 _V = "0, 0, 0"
 DEFAULTS = {
     "WAIT": {"TIME": 1},
+    "SFX": {"ID": 12222253, "START": 0, "END": 500, "SPEED": 1, "VOLUME": 1, "FADE IN": 0,
+            "FADE OUT": 0, "GLOBAL": False, "PROJECTILE TAG": "nil", "CANCEL": False},
     "ANIM": {"ANIM_USE": [1, 1], "PREVIEW": [0, 10], "SPEED": 1, "FADE IN": 0.1,
              "FADE OUT": 0, "LAST HIT": -1, "LOOPED": False},
     "VELO": {"FORCE": _V, "TIME": 0, "FADE": False, "TRACK": False, "LAST HIT": -1,
@@ -103,6 +105,8 @@ def node(kind: str, **kw) -> dict:
 
 
 def wait(t): return node("WAIT", time=t)
+def sfx(id, **kw): return node("SFX", id=id, **kw)
+def mesh(mesh_id, **kw): return visual("Mesh", amount=mesh_id, **kw)  # mesh ID lives in AMOUNT
 def anim(ids, **kw): return node("ANIM", anim=list(ids), **kw)
 def velo(**kw): return node("VELO", **kw)
 def hitbox(**kw): return node("HITBOX", **kw)
@@ -134,6 +138,9 @@ def skill(name, line, kind="SKILL", key=None, cooldown=0, tip="", prop=None, req
             ref = n.get(f)
             if ref not in (None, "nil") and ref not in branches:
                 raise ValueError(f"{name}: {f} -> missing branch {ref!r}")
+        for ref in filter(None, (n.get("RANDOM") or "").replace(" ", "").split(",")):
+            if ref not in branches:
+                raise ValueError(f"{name}: RANDOM -> missing branch {ref!r}")
     data = {"Line": line, "Prop": prop or {}, "Req": req or []}
     if branches:
         data["Branch"] = {k: {"Line": v, "Req": []} for k, v in branches.items()}

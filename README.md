@@ -8,7 +8,7 @@ Custom movesets for **Jujutsu Shenanigans** (Roblox), written by Opus 5.5 and st
 |---|---|
 | [`Games/`](Games/) | Movesets for characters from video games, one subfolder per game |
 | [`Anime/`](Anime/) | The same characters as they appear in anime adaptations, one subfolder per anime |
-| [`docs/`](docs/) | Research notes, code format spec, import guide |
+| [`docs/`](docs/) | Research notes, code format spec, import guide, [asset library](docs/ASSET-LIBRARY.md) |
 | [`tools/`](tools/) | Python generators that build the codes, plus a decoder |
 
 Each moveset folder holds `README.md` (move list and the code), `code.txt` (the code alone, for copy and paste) and `moveset.json` (readable decode).
