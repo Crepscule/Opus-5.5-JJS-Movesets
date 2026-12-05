@@ -1,0 +1,1649 @@
+[
+  {
+    "NAME": "M1 1",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            13,
+            18
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 20",
+          "TIME": 0.12,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.13
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Slash",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, 35",
+          "SIZE": 3,
+          "COLOR": "225, 235, 255",
+          "OPACITY": 0.1,
+          "ALT POSITION": "0, 0, 3",
+          "ALT ROTATION": "0, 0, 35",
+          "ALT SIZE": 3,
+          "ALT COLOR": "225, 235, 255",
+          "ALT OPACITY": 1,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 4",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "6, 5, 6",
+          "STUN": 0.4,
+          "STUN ANIM": true,
+          "DAMAGE": 2,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Melee",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "nil",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.25
+        }
+      ],
+      "Prop": {},
+      "Req": []
+    },
+    "K_NAME": "MELEE",
+    "TOOL TIP": ""
+  },
+  {
+    "NAME": "M1 2",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            13,
+            19
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 20",
+          "TIME": 0.12,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.13
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Slash",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, -35",
+          "SIZE": 3,
+          "COLOR": "225, 235, 255",
+          "OPACITY": 0.1,
+          "ALT POSITION": "0, 0, 3",
+          "ALT ROTATION": "0, 0, -35",
+          "ALT SIZE": 3,
+          "ALT COLOR": "225, 235, 255",
+          "ALT OPACITY": 1,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 4",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "6, 5, 6",
+          "STUN": 0.4,
+          "STUN ANIM": true,
+          "DAMAGE": 2,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Melee",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "nil",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.25
+        }
+      ],
+      "Prop": {},
+      "Req": []
+    },
+    "K_NAME": "MELEE",
+    "TOOL TIP": ""
+  },
+  {
+    "NAME": "M1 3",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            13,
+            20
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 20",
+          "TIME": 0.12,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.13
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Slash",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, 90",
+          "SIZE": 3,
+          "COLOR": "225, 235, 255",
+          "OPACITY": 0.1,
+          "ALT POSITION": "0, 0, 3",
+          "ALT ROTATION": "0, 0, 90",
+          "ALT SIZE": 3,
+          "ALT COLOR": "225, 235, 255",
+          "ALT OPACITY": 1,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 4",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "6, 5, 6",
+          "STUN": 0.4,
+          "STUN ANIM": true,
+          "DAMAGE": 2.5,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Melee",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "nil",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.25
+        }
+      ],
+      "Prop": {},
+      "Req": []
+    },
+    "K_NAME": "MELEE",
+    "TOOL TIP": ""
+  },
+  {
+    "NAME": "M1 4",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            13,
+            21
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 20",
+          "TIME": 0.12,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.13
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Slash",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 3,
+          "COLOR": "225, 235, 255",
+          "OPACITY": 0.1,
+          "ALT POSITION": "0, 0, 3",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 3,
+          "ALT COLOR": "225, 235, 255",
+          "ALT OPACITY": 1,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 4",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "6, 5, 6",
+          "STUN": 0.6,
+          "STUN ANIM": true,
+          "DAMAGE": 4,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Melee",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "launch",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.45
+        }
+      ],
+      "Prop": {},
+      "Req": [],
+      "Branch": {
+        "launch": {
+          "Line": [
+            {
+              "K_NAME": "VELO",
+              "FORCE": "0, 18, 35",
+              "TIME": 0.3,
+              "FADE": true,
+              "TRACK": false,
+              "LAST HIT": -1,
+              "RAGDOLL": 1.0,
+              "TRUE RAGDOLL": false,
+              "RELATIVE FROM BRANCH": true
+            }
+          ],
+          "Req": []
+        }
+      }
+    },
+    "K_NAME": "MELEE",
+    "TOOL TIP": ""
+  },
+  {
+    "NAME": "Sukukaja Step",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            13,
+            22
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "STATE",
+          "STATE": "IFrame",
+          "VALUE": 1,
+          "TIME": 0.2,
+          "DISABLE BURST": false,
+          "CANCEL ON END": false,
+          "LAST HIT": -1,
+          "BRANCH": "nil",
+          "CHECK": false
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 75",
+          "TIME": 0.2,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Afterimage2",
+          "TIME": 0.4,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 1,
+          "COLOR": "255, 225, 70",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 1,
+          "ALT COLOR": "255, 225, 70",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        }
+      ],
+      "Prop": {},
+      "Req": []
+    },
+    "K_NAME": "CHASE",
+    "TOOL TIP": "Short invincible dash.",
+    "COOLDOWN": 2.5
+  },
+  {
+    "NAME": "Zio",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            1,
+            3
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.25
+        },
+        {
+          "K_NAME": "PROJECTILE",
+          "DAMAGE": 6,
+          "STUN": 1.0,
+          "SPEED": 95,
+          "SIZE": "3, 3, 6",
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, 0",
+          "ATTACK TYPE": "Bullet",
+          "PROJECTILE TAG": "zio",
+          "REFLECT COUNT": 0,
+          "FILTER INTERVAL": 1,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "nil",
+          "BRANCH COLLIDED": "nil",
+          "CONTINUE": false,
+          "HIT RAGDOLL": false,
+          "STUN ANIM": true,
+          "HIT USER": false,
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CAN KILL": true,
+          "AIM LAST HIT": -1,
+          "TIME": 1.2,
+          "IGNORE WAKEUP": true,
+          "DEBREE": 0,
+          "CANCEL ENEMY": true,
+          "CACHE": true,
+          "CLEAR KNOCKBACK": false
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Weak Lightning",
+          "TIME": 1.2,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 2,
+          "COLOR": "255, 225, 70",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 2,
+          "ALT COLOR": "255, 225, 70",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "zio",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.45
+        }
+      ],
+      "Prop": {},
+      "Req": []
+    },
+    "K_NAME": "SKILL",
+    "TOOL TIP": "Izanagi lightning bolt. Fast, long range.",
+    "COOLDOWN": 6,
+    "KEY": 1
+  },
+  {
+    "NAME": "Swift Strike",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            13,
+            1
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.12
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 80",
+          "TIME": 0.18,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Whirl Slash",
+          "TIME": 0.3,
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 3,
+          "COLOR": "225, 235, 255",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 3",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 3,
+          "ALT COLOR": "225, 235, 255",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 5",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "7, 6, 10",
+          "STUN": 0.8,
+          "STUN ANIM": true,
+          "DAMAGE": 9,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Melee",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "launch",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.5
+        }
+      ],
+      "Prop": {},
+      "Req": [],
+      "Branch": {
+        "launch": {
+          "Line": [
+            {
+              "K_NAME": "VELO",
+              "FORCE": "0, 14, 28",
+              "TIME": 0.3,
+              "FADE": true,
+              "TRACK": false,
+              "LAST HIT": -1,
+              "RAGDOLL": 1.0,
+              "TRUE RAGDOLL": false,
+              "RELATIVE FROM BRANCH": true
+            }
+          ],
+          "Req": []
+        }
+      }
+    },
+    "K_NAME": "SKILL",
+    "TOOL TIP": "Gap-closing katana rush that launches.",
+    "COOLDOWN": 10,
+    "KEY": 2
+  },
+  {
+    "NAME": "Ziodyne",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            1,
+            6
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.5
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Weak Lightning",
+          "TIME": 0.5,
+          "POSITION": "0, 0, 10",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 6,
+          "COLOR": "255, 225, 70",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 10",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 6,
+          "ALT COLOR": "255, 225, 70",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 10,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Shake Heavy",
+          "TIME": 0.3,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 1,
+          "COLOR": "255, 255, 255",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 1,
+          "ALT COLOR": "255, 255, 255",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 10",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "14, 40, 14",
+          "STUN": 1.2,
+          "STUN ANIM": true,
+          "DAMAGE": 12,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Explosion",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "launch",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.6
+        }
+      ],
+      "Prop": {},
+      "Req": [],
+      "Branch": {
+        "launch": {
+          "Line": [
+            {
+              "K_NAME": "VELO",
+              "FORCE": "0, 25, 5",
+              "TIME": 0.3,
+              "FADE": true,
+              "TRACK": false,
+              "LAST HIT": -1,
+              "RAGDOLL": 1.0,
+              "TRUE RAGDOLL": false,
+              "RELATIVE FROM BRANCH": true
+            }
+          ],
+          "Req": []
+        }
+      }
+    },
+    "K_NAME": "SKILL",
+    "TOOL TIP": "Izanagi calls a lightning pillar ahead of you.",
+    "COOLDOWN": 16,
+    "KEY": 3
+  },
+  {
+    "NAME": "Bond Surge",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            24,
+            17
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Circle Glow",
+          "TIME": 0.8,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 6,
+          "COLOR": "255, 225, 70",
+          "OPACITY": 0.2,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 9,
+          "ALT COLOR": "255, 225, 70",
+          "ALT OPACITY": 1,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HPGIB",
+          "AMOUNT": 15
+        },
+        {
+          "K_NAME": "ULTGIB",
+          "AMOUNT": 8
+        },
+        {
+          "K_NAME": "STATE",
+          "STATE": "SpeedMultiplier",
+          "VALUE": 1.25,
+          "TIME": 8,
+          "DISABLE BURST": false,
+          "CANCEL ON END": false,
+          "LAST HIT": -1,
+          "BRANCH": "nil",
+          "CHECK": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.6
+        }
+      ],
+      "Prop": {
+        "AWK": true
+      },
+      "Req": []
+    },
+    "K_NAME": "SKILL",
+    "TOOL TIP": "Social Link power: heal, gain awakening, short speed boost.",
+    "COOLDOWN": 25,
+    "KEY": 4
+  },
+  {
+    "NAME": "Rapid Slash",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            13,
+            16
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 45",
+          "TIME": 0.12,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Slash",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, 40",
+          "SIZE": 3,
+          "COLOR": "225, 235, 255",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 3",
+          "ALT ROTATION": "0, 0, 40",
+          "ALT SIZE": 3,
+          "ALT COLOR": "225, 235, 255",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 4",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "7, 6, 7",
+          "STUN": 0.5,
+          "STUN ANIM": true,
+          "DAMAGE": 3,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Melee",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "nil",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.12
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 45",
+          "TIME": 0.12,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Slash",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, 40",
+          "SIZE": 3,
+          "COLOR": "225, 235, 255",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 3",
+          "ALT ROTATION": "0, 0, 40",
+          "ALT SIZE": 3,
+          "ALT COLOR": "225, 235, 255",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 4",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "7, 6, 7",
+          "STUN": 0.5,
+          "STUN ANIM": true,
+          "DAMAGE": 3,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Melee",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "nil",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.12
+        },
+        {
+          "K_NAME": "VELO",
+          "FORCE": "0, 0, 45",
+          "TIME": 0.12,
+          "FADE": false,
+          "TRACK": true,
+          "LAST HIT": -1,
+          "RAGDOLL": 0,
+          "TRUE RAGDOLL": false,
+          "RELATIVE FROM BRANCH": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Slash",
+          "TIME": 0.3,
+          "POSITION": "0, 0, 3",
+          "ROTATION": "0, 0, -40",
+          "SIZE": 4,
+          "COLOR": "255, 225, 70",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 3",
+          "ALT ROTATION": "0, 0, -40",
+          "ALT SIZE": 4,
+          "ALT COLOR": "255, 225, 70",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 4",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "8, 6, 8",
+          "STUN": 0.8,
+          "STUN ANIM": true,
+          "DAMAGE": 5,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Melee",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "launch",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.4
+        }
+      ],
+      "Prop": {},
+      "Req": [],
+      "Branch": {
+        "launch": {
+          "Line": [
+            {
+              "K_NAME": "VELO",
+              "FORCE": "0, 18, 35",
+              "TIME": 0.3,
+              "FADE": true,
+              "TRACK": false,
+              "LAST HIT": -1,
+              "RAGDOLL": 1.0,
+              "TRUE RAGDOLL": false,
+              "RELATIVE FROM BRANCH": true
+            }
+          ],
+          "Req": []
+        }
+      }
+    },
+    "K_NAME": "SPECIAL",
+    "TOOL TIP": "Three-hit katana flurry that ends in a launcher.",
+    "COOLDOWN": 14
+  },
+  {
+    "NAME": "Magatsu-Izanagi",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            1,
+            11
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "STATE",
+          "STATE": "IFrame",
+          "VALUE": 1,
+          "TIME": 1.2,
+          "DISABLE BURST": false,
+          "CANCEL ON END": false,
+          "LAST HIT": -1,
+          "BRANCH": "nil",
+          "CHECK": false
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Circle Glow",
+          "TIME": 1.2,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 10,
+          "COLOR": "255, 50, 50",
+          "OPACITY": 0.2,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 14,
+          "ALT COLOR": "255, 50, 50",
+          "ALT OPACITY": 1,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Screen Color",
+          "TIME": 1.0,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 1,
+          "COLOR": "255, 50, 50",
+          "OPACITY": 0.6,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 1,
+          "ALT COLOR": "255, 50, 50",
+          "ALT OPACITY": 1,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Shake Heavy",
+          "TIME": 0.8,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 1,
+          "COLOR": "255, 255, 255",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 1,
+          "ALT COLOR": "255, 255, 255",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 1.2
+        },
+        {
+          "K_NAME": "STATE",
+          "STATE": "SpeedMultiplier",
+          "VALUE": 1.25,
+          "TIME": 40,
+          "DISABLE BURST": false,
+          "CANCEL ON END": false,
+          "LAST HIT": -1,
+          "BRANCH": "nil",
+          "CHECK": false
+        },
+        {
+          "K_NAME": "STATE",
+          "STATE": "JumpMultiplier",
+          "VALUE": 1.15,
+          "TIME": 40,
+          "DISABLE BURST": false,
+          "CANCEL ON END": false,
+          "LAST HIT": -1,
+          "BRANCH": "nil",
+          "CHECK": false
+        }
+      ],
+      "Prop": {},
+      "Req": []
+    },
+    "K_NAME": "AWAKENING",
+    "TOOL TIP": "Awaken Magatsu-Izanagi: faster, higher jump, Myriad Truths unlocked.",
+    "DURATION": 40
+  },
+  {
+    "NAME": "Myriad Truths",
+    "DATA": {
+      "Line": [
+        {
+          "K_NAME": "ANIM",
+          "ANIM_USE": [
+            13,
+            11
+          ],
+          "PREVIEW": [
+            0,
+            10
+          ],
+          "SPEED": 1,
+          "FADE IN": 0.1,
+          "FADE OUT": 0,
+          "LAST HIT": -1,
+          "LOOPED": false
+        },
+        {
+          "K_NAME": "STATE",
+          "STATE": "IFrame",
+          "VALUE": 1,
+          "TIME": 1.0,
+          "DISABLE BURST": false,
+          "CANCEL ON END": false,
+          "LAST HIT": -1,
+          "BRANCH": "nil",
+          "CHECK": false
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Screen Color",
+          "TIME": 1.0,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 1,
+          "COLOR": "255, 50, 50",
+          "OPACITY": 0.5,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 1,
+          "ALT COLOR": "255, 50, 50",
+          "ALT OPACITY": 1,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.8
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Sparks",
+          "TIME": 0.4,
+          "POSITION": "0, 0, 10",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 4,
+          "COLOR": "255, 50, 50",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 10",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 4,
+          "ALT COLOR": "255, 50, 50",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 6,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Shake Light",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 1,
+          "COLOR": "255, 255, 255",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 1,
+          "ALT COLOR": "255, 255, 255",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 10",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "26, 24, 26",
+          "STUN": 0.9,
+          "STUN ANIM": true,
+          "DAMAGE": 6,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Explosion",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "nil",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.35
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Weak Lightning",
+          "TIME": 0.4,
+          "POSITION": "0, 0, 10",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 4,
+          "COLOR": "255, 225, 70",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 10",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 4,
+          "ALT COLOR": "255, 225, 70",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 6,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Shake Light",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 1,
+          "COLOR": "255, 255, 255",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 1,
+          "ALT COLOR": "255, 255, 255",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 10",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "26, 24, 26",
+          "STUN": 0.9,
+          "STUN ANIM": true,
+          "DAMAGE": 6,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Explosion",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "nil",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.35
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Black Flash",
+          "TIME": 0.4,
+          "POSITION": "0, 0, 10",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 4,
+          "COLOR": "255, 50, 50",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 10",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 4,
+          "ALT COLOR": "255, 50, 50",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 6,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "VISUAL",
+          "EFFECT": "Shake Light",
+          "TIME": 0.2,
+          "POSITION": "0, 0, 0",
+          "ROTATION": "0, 0, 0",
+          "SIZE": 1,
+          "COLOR": "255, 255, 255",
+          "OPACITY": 0,
+          "ALT POSITION": "0, 0, 0",
+          "ALT ROTATION": "0, 0, 0",
+          "ALT SIZE": 1,
+          "ALT COLOR": "255, 255, 255",
+          "ALT OPACITY": 0,
+          "TEXTURE": 0,
+          "BODY PART": "HumanoidRootPart",
+          "EASING STYLE": "Linear",
+          "EASING DIRECTION": "In",
+          "PROJECTILE TAG": "nil",
+          "VISUAL TAG": "nil",
+          "AMOUNT": 1,
+          "RUN ON SERVER": false,
+          "RELATIVE FROM BRANCH": false,
+          "CANCEL ON INTERRUPT": false,
+          "CAN COLLIDE": false,
+          "LAST HIT": -1
+        },
+        {
+          "K_NAME": "HITBOX",
+          "POSITION": "0, 0, 10",
+          "ROTATION": "0, 0, 0",
+          "SIZE": "28, 26, 28",
+          "STUN": 1.5,
+          "STUN ANIM": true,
+          "DAMAGE": 10,
+          "DEBREE": 0,
+          "ATTACK TYPE": "Explosion",
+          "BLOCKABLE": true,
+          "360 BLOCK": false,
+          "CANCEL ENEMY": true,
+          "CLEAR KNOCKBACK": false,
+          "CAN KILL": true,
+          "HIT RAGDOLL": false,
+          "HIT USER": false,
+          "SINGLE TARGET": true,
+          "BRANCH": "nil",
+          "BRANCH TARGET": "launch",
+          "BRANCH FINISHER": "nil",
+          "PROJECTILE TAG": "nil",
+          "IGNORE WAKEUP": false
+        },
+        {
+          "K_NAME": "WAIT",
+          "TIME": 0.8
+        }
+      ],
+      "Prop": {
+        "AWK2": true
+      },
+      "Req": [],
+      "Branch": {
+        "launch": {
+          "Line": [
+            {
+              "K_NAME": "VELO",
+              "FORCE": "0, 30, 10",
+              "TIME": 0.3,
+              "FADE": true,
+              "TRACK": false,
+              "LAST HIT": -1,
+              "RAGDOLL": 1.5,
+              "TRUE RAGDOLL": false,
+              "RELATIVE FROM BRANCH": true
+            }
+          ],
+          "Req": []
+        }
+      }
+    },
+    "K_NAME": "SKILL",
+    "TOOL TIP": "Awakened only. Magatsu-Izanagi unleashes three slashes of truth.",
+    "COOLDOWN": 30,
+    "KEY": 4
+  }
+]
