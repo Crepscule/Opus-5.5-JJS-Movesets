@@ -80,9 +80,11 @@ _ALIASES = {"anim": "ANIM_USE", "attack_type2": "ATTACK TYPE2", "block360": "360
 _ALT = {"COLOR": "ALT COLOR", "SIZE": "ALT SIZE", "OPACITY": "ALT OPACITY",
         "POSITION": "ALT POSITION", "ROTATION": "ALT ROTATION"}
 
+# "Black Flash" is deliberately absent: this repo's movesets do not use it (see docs/RESEARCH.md),
+# and leaving it out makes skill() reject it if a generator ever tries.
 EFFECTS = set("""Cancel|Overlay|Shake Light|Clash|Melee Trail|Beams|Wind Streak|Star|Mesh|Light|
 Billboard|Wind Expand|360 Wind|Whirl Slash|Camera|Beam|Circle Glow|Flames|Distortion|Star Outline|
-Afterimage2|Field of View|Cleave|Cylinder|Black Flash|Energy Sparks|Blood|Cursed Energy|Block|Ring|
+Afterimage2|Field of View|Cleave|Cylinder|Energy Sparks|Blood|Cursed Energy|Block|Ring|
 Sparks|Mass Hit|Burst|Wedge|Shake Heavy|Slash|Dismantle|Afterimage|Rough Energy|Screen Color|Sphere|
 Weak Lightning|Wind Ring|Shine|Shake Medium|Visibility|Glow""".replace("\n", "").split("|"))
 
@@ -123,6 +125,16 @@ def add_health(amount): return node("HPGIB", amount=amount)
 
 HIDE_IN_AWAKENING = {"AWK": True}   # base-only move
 AWAKENED_ONLY = {"AWK2": True}      # hidden until awakened
+
+
+def is_awakened(s: dict) -> bool:
+    """True for a skill that only shows while awakened (built with AWAKENED_ONLY)."""
+    return '"AWK2":true' in s["DATA"]
+
+
+def is_base_only(s: dict) -> bool:
+    """True for a skill hidden while awakened (built with HIDE_IN_AWAKENING)."""
+    return '"AWK":true' in s["DATA"]
 
 _BRANCH_FIELDS = ("BRANCH", "BRANCH TARGET", "BRANCH FINISHER", "BRANCH COLLIDED")
 

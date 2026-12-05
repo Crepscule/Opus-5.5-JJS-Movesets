@@ -42,15 +42,32 @@ A readable decode is in [`moveset.json`](moveset.json).
 
 def slot(s):
     if s["K_NAME"] == "SKILL":
-        awakened = '"AWK2":true' in s["DATA"]
-        return f"{s['KEY']}" + (" (awakened)" if awakened else "")
+        return f"{s['KEY']}" + (" (awakened)" if jjs.is_awakened(s) else "")
     return SLOT[s["K_NAME"]]
+
+
+def check(name, skills):
+    """One skill per slot, a base skill in every key 1-4, keys 1-4 only."""
+    seen = {}
+    for s in skills:
+        if s["K_NAME"] != "SKILL":
+            continue
+        if s["KEY"] not in (1, 2, 3, 4):
+            raise SystemExit(f"{name}: {s['NAME']} is not in a key 1-4")
+        k = (s["KEY"], jjs.is_awakened(s))
+        if k in seen:
+            raise SystemExit(f"{name}: {s['NAME']} and {seen[k]} share slot {slot(s)}")
+        seen[k] = s["NAME"]
+    missing = [k for k in (1, 2, 3, 4) if (k, False) not in seen]
+    if missing:
+        raise SystemExit(f"{name}: no base skill in key(s) {missing}")
 
 
 def main():
     for name in MODULES:
         mod = importlib.import_module(f"movesets.{name}")
         skills = mod.build()
+        check(mod.META["character"], skills)
         code = jjs.encode(skills)
         assert jjs.decode(code) == skills, f"{name}: encode/decode round trip failed"
         assert code.startswith("KLUv/"), f"{name}: not a zstd frame"

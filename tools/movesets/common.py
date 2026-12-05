@@ -1,136 +1,266 @@
-"""Building blocks shared by the Persona movesets: visuals, sound (library.py) and branches."""
+"""Building blocks shared by the three Persona movesets.
+
+Every kit here comes from a published moveset, broken down in docs/MOVESET-ANALYSIS.md and
+sourced in docs/RESEARCH.md. Sound and mesh IDs come from library.py; none of this was
+verified in-game.
+"""
 from jjs import *  # noqa: F401,F403
 import library as lib
 
 SLASH_ROT = [(0, 0, 35), (0, 0, -35), (0, 0, 90), (0, 0, 0)]
 
 
+# --------------------------------------------------------------------------- sound, light
+
+
 def snd(cat, i=0, vol=0.8, **kw):
-    """Play a sound from the SFX library (deterministic pick)."""
+    """One sound from the SFX library (the pick is deterministic, so builds do not drift)."""
     return sfx(lib.pick(cat, i), volume=vol, **kw)
 
 
-def wmesh(i, color, size=3, alt_size=4.5, time=0.25, pos=(0, 0, 3), rot=(0, 0, 0)):
-    """Wind-swing mesh that grows and fades: the slash trail."""
-    return mesh(lib.mesh_id("wind_swings", i), color=color, size=size, alt_size=alt_size,
-                time=time, position=pos, rotation=rot, opacity=0.2, alt_opacity=1)
+def blade(cat, i, vol=0.7, cloth=0.5):
+    """A cut: the whoosh of the blade plus the cloth of the arm following it."""
+    return [snd(cat, i, vol), snd("swings_cloth", i + 1, vol * cloth)]
 
 
-def orb(color, size, alt_size, time=0.4, pos=(0, 0, 8), inside_out=False):
-    """Expanding translucent sphere."""
-    return mesh(lib.INSIDE_OUT_SPHERE if inside_out else lib.SPHERE, color=color, size=size,
-                alt_size=alt_size, time=time, position=pos, opacity=0.35, alt_opacity=1)
+def spark(color, amount=6, size=2, time=0.25, pos=(0, 0, 4), effect="Sparks", **kw):
+    return visual(effect, color=color, amount=amount, size=size, time=time, position=pos, **kw)
+
+
+def ring(color, size=3, alt=None, time=0.35, pos=(0, 0, 6), opacity=0.8, **kw):
+    """Expanding ring: the readable edge of a hit."""
+    return visual("Ring", color=color, size=size,
+                  alt_size=size * 2.4 if alt is None else alt, time=time, position=pos,
+                  opacity=opacity, alt_opacity=0.1, **kw)
+
+
+def trail(i, color, size=2.5, alt=4.5, time=0.2, pos=(0, 0, 3), rot=(0, 0, 0), opacity=0.15,
+          effect="Slash"):
+    """The swing: a wind-swing mesh that grows and fades, with the slash plate inside it."""
+    return [mesh(lib.mesh_id("wind_swings", i), color=color, size=size, alt_size=alt,
+                 time=time, position=pos, rotation=rot, opacity=opacity, alt_opacity=1),
+            visual(effect, color=color, size=size, time=time, position=pos, rotation=rot,
+                   opacity=0.1, alt_opacity=1)]
+
+
+def pillar(color, size=8, alt=12, time=0.4, pos=(0, 0, 6), opacity=0.15, **kw):
+    """Column of light: a Persona's blow or a charged strike."""
+    return visual("Cylinder", color=color, size=size, alt_size=alt, time=time, position=pos,
+                  opacity=opacity, alt_opacity=1, **kw)
+
+
+def orb(color, small=2, big=8, time=0.4, pos=(0, 0, 6), inside_out=False, opacity=0.35, **kw):
+    """A sphere mesh that grows; inside_out opens as a shell around the user."""
+    return mesh(lib.INSIDE_OUT_SPHERE if inside_out else lib.SPHERE, color=color, size=small,
+                alt_size=big, time=time, position=pos, opacity=opacity, alt_opacity=1, **kw)
+
+
+def screen(color, opacity=0.5, time=0.7):
+    return visual("Screen Color", color=color, opacity=opacity, alt_opacity=1, time=time)
+
+
+def shake(kind="Light", time=0.2):
+    return visual(f"Shake {kind}", time=time)
+
+
+# --------------------------------------------------------------------------- personas
+
+
+def card_cut(color, pos=(0, 4, 3), accent=None):
+    """A Persona card cut in two: the P4/P5 summon, and the P3 awakening in the Movie."""
+    return [snd("quickdraw", 0, 0.7), snd("debris", 1, 0.55),
+            visual("Slash", color=accent or (255, 255, 255), size=3, time=0.18, position=pos,
+                   rotation=(0, 0, 90), opacity=0.1, alt_opacity=1),
+            visual("Star Outline", color=color, size=2, alt_size=6, time=0.32, position=pos,
+                   opacity=0.1, alt_opacity=1),
+            spark(color, 10, 2, 0.32, pos)]
+
+
+def evoker(color, accent=None):
+    """The Evoker to the temple: report, flash, and the Persona tearing out of the shot."""
+    return [snd("gunshot_punch", 0, 0.9), snd("bass", 1, 0.75),
+            spark((255, 255, 255), 8, 2, 0.2, (0, 4, 2)),
+            visual("Star", color=accent or color, size=2, alt_size=7, time=0.35,
+                   position=(0, 4, 2), opacity=0.2, alt_opacity=1),
+            screen(color, 0.3, 0.5)]
+
+
+def persona_aura(color, trail=None, time=0.7, pos=(0, 0, -3), height=10):
+    """The Persona standing behind the user: ground glow, column, turning silhouette."""
+    return [visual("Circle Glow", color=color, size=5, alt_size=9, time=time, position=pos,
+                   opacity=0.15, alt_opacity=0.9),
+            pillar(trail or color, height, height * 1.3, time, (pos[0], 4, pos[2]), 0.12),
+            mesh(lib.mesh_id("spinning", 0), color=trail or color, size=height * 0.4,
+                 alt_size=height * 0.85, time=time, position=(pos[0], 3, pos[2]),
+                 opacity=0.1, alt_opacity=0.8),
+            visual("Energy Sparks", color=color, amount=8, size=2, time=time,
+                   position=(pos[0], 3, pos[2]))]
+
+
+def persona_strike(color, pos=(0, 0, 6), size=7, time=0.35, accent=None):
+    """The Persona's blow landing: column, ring, shards and a shake."""
+    return [pillar(color, size * 0.8, size * 0.3, time, pos, 0.1),
+            ring(color, size * 0.5, size * 1.7, time, pos),
+            spark(accent or color, 8, 3, time, pos),
+            mesh(lib.mesh_id("impact", 0), color=color, size=size * 0.6, alt_size=size,
+                 time=time, position=pos, opacity=0.2, alt_opacity=1),
+            shake("Medium", 0.2)]
 
 
 def telegraph(color, pos=(0, 0, 10), size=8, time=0.5):
-    """Ground warning ring so big moves are readable (and look good)."""
+    """Ground warning ring, so a big move can be read and dodged."""
     return [visual("Ring", color=color, size=size, alt_size=size * 0.4, time=time, position=pos,
                    opacity=0.6, alt_opacity=0.1),
             visual("Circle Glow", color=color, size=size * 0.6, time=time, position=pos,
                    opacity=0.5, alt_opacity=0.2)]
 
 
+# --------------------------------------------------------------------------- branches
+
+
 def launch_branch(up=18, fwd=35, ragdoll=1.0):
-    """Branch run on the *target*: knocks them away from the attacker."""
+    """Run on the target: knocks them away from the attacker."""
     return [velo(force=(0, up, fwd), time=0.3, fade=True, ragdoll=ragdoll,
                  relative_from_branch=True)]
 
 
-def hit_branch(cat, i=0, awk=1.0):
-    """Branch run by the *user* on a confirmed hit: impact sound + awakening gain."""
-    return [snd(cat, i, 0.9), add_awakening(awk)]
+def slam_branch(down=45, ragdoll=1.2):
+    """Run on the target: drives them into the ground."""
+    return [velo(force=(0, -down, 0), time=0.25, ragdoll=ragdoll, relative_from_branch=True)]
 
 
-def impact(tag, color, cat="blasts", i=0, fx="Sparks"):
-    """Branch run by the user when projectile `tag` lands: effects at the projectile."""
-    return [snd(cat, i, 0.9),
-            visual(fx, color=color, amount=5, size=2, time=0.3, projectile_tag=tag),
-            mesh(lib.SPHERE, color=color, size=1, alt_size=5, time=0.3, projectile_tag=tag,
-                 opacity=0.3, alt_opacity=1)]
+def pull_branch(up=14, fwd=-26, ragdoll=0.6):
+    """Run on the target: drags them back towards the attacker (a hook or a grab)."""
+    return [velo(force=(0, up, fwd), time=0.3, ragdoll=ragdoll, relative_from_branch=True)]
 
 
-def m1_chain(anims, color, swing="slashes", hit="stabs", flash=None, dmg=(2, 2, 2.5, 4),
-             windup=0.13, size=(6, 5, 6)):
-    """Four MELEE entries: swing sound, trail mesh, hit sound, awakening gain.
-    M1 4 launches and rolls a 25% Black Flash crit."""
+def hit_branch(cat, i=0, awk=1.0, spark_color=None, pitch=0):
+    """Run by the user on a confirmed hit: impact sound, sparks and awakening gauge."""
+    out = [snd(cat, i + pitch, 0.9)]
+    if spark_color:
+        out.append(visual("Sparks", color=spark_color, amount=4, size=2, time=0.25,
+                          position=(0, 0, 4)))
+    return out + [add_awakening(awk)]
+
+
+def impact(tag, color, cat="blasts", i=0, fx="Sparks", size=2, pos=(0, 0, 0)):
+    """Run by the user when projectile `tag` lands: effects at the projectile."""
+    return [snd(cat, i, 0.9), snd("debris", i + 1, 0.5),
+            visual(fx, color=color, amount=5, size=size, time=0.25, position=pos,
+                   projectile_tag=tag),
+            ring(color, size, size * 2.4, 0.3, pos, projectile_tag=tag),
+            orb(color, 1, 5, 0.3, pos, opacity=0.3, projectile_tag=tag)]
+
+
+# --------------------------------------------------------------------------- melee
+
+
+def m1_chain(anims, color, spark_color=None, swing="slashes", hit="stabs",
+             dmg=(2, 2, 3, 4.5), windup=0.12, size=(6, 5, 6), finisher=True):
+    """The M1 string: swing, trail, cut and a confirmed hit per beat; the last beat launches."""
     out = []
-    for i, (a, d) in enumerate(zip(anims, dmg)):
-        last = i == 3
-        line = [
-            anim(a), snd(swing, i * 3, 0.7),
-            velo(force=(0, 0, 20), time=0.12, track=True),
-            wait(windup),
-            wmesh(i * 4, color, size=2.5, alt_size=3.5, time=0.2, rot=SLASH_ROT[i]),
-            visual("Slash", color=color, size=3, time=0.2, position=(0, 0, 3),
-                   rotation=SLASH_ROT[i], opacity=0.1, alt_opacity=1),
-            hitbox(position=(0, 0, 4), size=size, damage=d, stun=0.6 if last else 0.4,
-                   stun_anim=True, branch="hit", branch_target="launch" if last else "nil"),
-        ]
-        branches = {"hit": hit_branch(hit, i, 0.8 if last else 0.5)}
+    for i, a in enumerate(anims):
+        last = finisher and i == len(anims) - 1
+        line = [anim(a), *blade(swing, i * 3 + 1, 0.7),
+                velo(force=(0, 0, 18 + i * 2), time=0.12, track=True),
+                wait(windup),
+                *trail(i * 4, color, size=2.5, alt=3.5, rot=SLASH_ROT[i % 4]),
+                hitbox(position=(0, 0, 4), size=size, damage=dmg[i % len(dmg)],
+                       stun=0.7 if last else 0.4, stun_anim=True, branch="hit",
+                       branch_target="launch" if last else "nil")]
+        branches = {"hit": hit_branch(hit, i, 0.9 if last else 0.5, spark_color)}
         if last:
-            line.append(node("BRANCH", random="crit,plain,plain,plain", last_hit=0.3))
+            branches["hit"].append(shake("Light"))
             branches["launch"] = launch_branch()
-            branches["crit"] = [snd("shockwaves", 2, 1.0),
-                                visual("Black Flash", color=flash or color, size=4, time=0.4,
-                                       position=(0, 0, 4)),
-                                visual("Shake Medium", time=0.2),
-                                hitbox(position=(0, 0, 4), size=(7, 6, 7), damage=3, stun=0.8,
-                                       stun_anim=True, hit_ragdoll=True),
-                                add_awakening(3)]
-            branches["plain"] = [wait(0.01)]
-        line.append(wait(0.45 if last else 0.25))
+        line.append(wait(0.5 if last else 0.22))
         out.append(skill(f"M1 {i + 1}", line, kind="MELEE", branches=branches))
     return out
 
 
-def dash(name, anim_ids, color, force=75, cooldown=2.5):
-    line = [anim(anim_ids), snd("speed", 0, 0.7), snd("swings_cloth", 3, 0.6),
+def slash_hit(i, color, dmg, stun=0.4, snd_cat="slashes", size=(7, 6, 7), **hb):
+    """One beat of a combo: swing, trail, cut and a hitbox."""
+    return [snd(snd_cat, i * 2 + 1, 0.8),
+            *trail(i * 3 + 1, color, size=3, alt=4.5, time=0.2, rot=SLASH_ROT[i % 4]),
+            hitbox(position=(0, 0, 4), size=size, damage=dmg, stun=stun, stun_anim=True, **hb)]
+
+
+def dash(name, anim_ids, color, force=75, cooldown=2.5, accent=None,
+         tip="Short invincible dash."):
+    line = [anim(anim_ids), snd("speed", 0, 0.7), snd("swings_cloth", 3, 0.55),
             state("IFrame", time=0.2),
             velo(force=(0, 0, force), time=0.2, track=True),
-            visual("Afterimage2", color=color, time=0.4),
+            visual("Afterimage2", color=accent or color, time=0.4),
             visual("Wind Streak", color=color, size=2, time=0.3)]
-    return skill(name, line, kind="CHASE", cooldown=cooldown, tip="Short invincible dash.")
+    return skill(name, line, kind="CHASE", cooldown=cooldown, tip=tip)
+
+
+# --------------------------------------------------------------------------- ranged
 
 
 def bolt(tag, color, effect, dmg, B, cast=("blasts", 0), speed=90, size=(3, 3, 5), time=1.2,
-         stun=1.0, pos=(0, 0, 3), rot=(0, 0, 0), **kw):
-    """Cast sound + projectile + glued visual. Registers its impact branch in dict B,
+         stun=1.0, pos=(0, 0, 3), rot=(0, 0, 0), trail_color=None, **kw):
+    """Cast sound, travelling projectile and its glued visual. The impact branch lands in B,
     which the caller passes to skill(branches=B)."""
-    B[f"hit_{tag}"] = impact(tag, color)
+    B[f"hit_{tag}"] = impact(tag, trail_color or color)
     return [snd(*cast),
             projectile(projectile_tag=tag, position=pos, rotation=rot, size=size, speed=speed,
                        time=time, damage=dmg, stun=stun, stun_anim=True, attack_type="Bullet",
                        branch=f"hit_{tag}", **kw),
-            visual(effect, color=color, projectile_tag=tag, time=time, size=2)]
+            visual(effect, color=color, projectile_tag=tag, time=time, size=2),
+            spark(trail_color or color, 4, 2, 0.2, pos)]
 
 
-def slash_hit(i, color, dmg, stun=0.4, snd_cat="slashes", size=(7, 6, 7), **hb):
-    """One beat of a combo: swing sound, trail mesh, slash visual, hitbox."""
-    return [snd(snd_cat, i * 2 + 1, 0.8),
-            wmesh(i * 3 + 1, color, size=3, alt_size=4.5, time=0.2, rot=SLASH_ROT[i % 4]),
-            visual("Slash", color=color, size=3.5, time=0.2, position=(0, 0, 3),
-                   rotation=SLASH_ROT[i % 4], opacity=0.1, alt_opacity=1),
-            hitbox(position=(0, 0, 4), size=size, damage=dmg, stun=stun, stun_anim=True, **hb)]
+def muzzle(color, i=0, cat="gunshot_punch"):
+    """Gunshot: report, muzzle flash and a short flash ring."""
+    return [snd(cat, i, 0.9),
+            spark(color, 4, 2, 0.15, (0, 2, 3)),
+            visual("Star", color=color, size=1.5, time=0.12, position=(0, 2, 3))]
+
+
+def beam_line(color, dmg, hits=8, step=0.1, reach=4.5, effect="Weak Lightning",
+              sound="lightning", size=(6, 6, 10), launch=False):
+    """A sustained multi-hit beam: each tick draws the beam further out and hits."""
+    out = []
+    for i in range(hits):
+        last = i == hits - 1
+        out += [snd(sound, i * 3, 0.55),
+                visual(effect, color=color, amount=3, size=3, time=0.25,
+                       position=(0, 2, 4 + reach * i)),
+                hitbox(position=(0, 0, 6 + reach * i * 0.6), size=size, damage=dmg,
+                       stun=0.9 if last else 0.25, stun_anim=True, single_target=False,
+                       attack_type="Explosion",
+                       branch_target="launch" if launch and last else "nil"),
+                wait(step)]
+    return out
 
 
 def aoe_pulse(color, effect, dmg, size=(22, 24, 22), pos=(0, 0, 8), stun=0.8,
               branch_target="nil", sound=("blasts", 0), fx_amount=6):
-    """Sound + expanding sphere + burst + explosion hitbox at the same instant."""
+    """Sound, expanding spheres, burst, shake and the impact box at the same instant."""
     return [snd(*sound, 1.0),
             orb(color, 2, max(size) / 3, time=0.45, pos=pos),
             visual(effect, color=color, amount=fx_amount, size=4, time=0.4, position=pos),
-            visual("Shake Light", time=0.2),
+            mesh(lib.mesh_id("explosions", 0), color=color, size=4, alt_size=8, time=0.35,
+                 position=pos, opacity=0.2, alt_opacity=1),
+            shake("Light", 0.2),
             hitbox(position=pos, size=size, damage=dmg, stun=stun, stun_anim=True,
                    attack_type="Explosion", branch_target=branch_target)]
 
 
-def awakening(name, anim_ids, color, tip, duration=40, speed=1.2, sound=("lightning", 6)):
+# --------------------------------------------------------------------------- awakening
+
+
+def awakening(name, anim_ids, color, tip, duration=40, speed=1.25, accent=None,
+              sound=("lightning", 6), summon="card"):
+    """The install: summon, Persona behind the user, screen wash, lasting speed and jump."""
+    call = evoker(color, accent) if summon == "evoker" else card_cut(color, accent=accent)
     line = [anim(anim_ids), snd(*sound, 1.0), snd("bass", 0, 1.0), state("IFrame", time=1.2),
-            visual("Circle Glow", color=color, size=10, alt_size=14, time=1.2,
+            *call, snd("speed", 2, 0.8),
+            *persona_aura(color, trail=accent, time=1.2, pos=(0, 0, -3), height=14),
+            visual("Circle Glow", color=color, size=10, alt_size=16, time=1.2,
                    opacity=0.2, alt_opacity=1),
-            orb(color, 2, 18, time=1.2, pos=(0, 0, 0), inside_out=True),
-            visual("Screen Color", color=color, opacity=0.6, alt_opacity=1, time=1.0),
-            visual("Shake Heavy", time=0.8), wait(1.2),
+            orb(color, 2, 22, time=1.2, pos=(0, 0, 0), inside_out=True),
+            screen(color, 0.6, 1.0), shake("Heavy", 0.8), wait(1.2),
             state("SpeedMultiplier", value=speed, time=duration),
             state("JumpMultiplier", value=1.15, time=duration)]
     return skill(name, line, kind="AWAKENING", duration=duration, tip=tip)

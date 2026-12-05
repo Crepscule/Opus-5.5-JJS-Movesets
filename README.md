@@ -8,7 +8,7 @@ Custom movesets for **Jujutsu Shenanigans** (Roblox), written by Opus 5.5 and st
 |---|---|
 | [`Games/`](Games/) | Movesets for characters from video games, one subfolder per game |
 | [`Anime/`](Anime/) | The same characters as they appear in anime adaptations, one subfolder per anime |
-| [`docs/`](docs/) | Research notes, code format spec, import guide, [asset library](docs/ASSET-LIBRARY.md) |
+| [`docs/`](docs/) | Research notes, code format spec, import guide, [asset library](docs/ASSET-LIBRARY.md), [moveset analysis](docs/MOVESET-ANALYSIS.md) |
 | [`tools/`](tools/) | Python generators that build the codes, plus a decoder |
 
 Each moveset folder holds `README.md` (move list and the code), `code.txt` (the code alone, for copy and paste) and `moveset.json` (readable decode).
@@ -17,13 +17,17 @@ Each moveset folder holds `README.md` (move list and the code), `code.txt` (the 
 
 | Character | Game | Anime | Concept |
 |---|---|---|---|
-| Yu Narukami | [Persona 4](Games/Persona-4/Yu-Narukami) | [Persona 4 The Animation](Anime/Persona-4-The-Animation) | Katana and Zio, awakens into Magatsu-Izanagi |
-| Makoto Yuki | [Persona 3](Games/Persona-3/Makoto-Yuki) | [Persona 3 The Movie](Anime/Persona-3-The-Movie) | Sword and Bufu ice, Orpheus counter, awakens into Thanatos |
-| Ren Amamiya | [Persona 5](Games/Persona-5/Ren-Amamiya) | [Persona 5 The Animation](Anime/Persona-5-The-Animation) | Dagger, gun, grapple and stealth, awakens into Satanael |
+| Yu Narukami | [Persona 4](Games/Persona-4/Yu-Narukami) | [Persona 4 The Animation](Anime/Persona-4-The-Animation) | Katana and Izanagi, from the P4AU kit: Zio, Swift Strike (low slide), Raging Lion (overhead), Heroic Bravery (grab), Lightning Flash; awakens into Izanagi-no-Okami with Ziodyne and Myriad Truths |
+| Makoto Yuki | [Persona 3](Games/Persona-3/Makoto-Yuki) | [Persona 3 The Movie](Anime/Persona-3-The-Movie) | Evoker summons with Orpheus and Thanatos: Agi, Mamudo, Shift and Cadenza; Thanatos on R; awakens into Messiah with Armageddon |
+| Ren Amamiya | [Persona 5](Games/Persona-5/Ren-Amamiya) | [Persona 5 The Animation](Anime/Persona-5-The-Animation) | Joker's Smash kit: knife, Gun, Eiha, Grappling Hook, Rebel's Guard, All-Out Attack; Arsene upgrades every special (Eigaon, Wings of Rebellion, Tetrakarn / Makarakarn) |
+
+Move lists follow each character's real moveset (see [docs/RESEARCH.md](docs/RESEARCH.md)
+for the sources and [docs/MOVESET-ANALYSIS.md](docs/MOVESET-ANALYSIS.md) for the move by
+move comparison). No moveset uses the Black Flash effect.
 
 ## Honest status
 
-The codes are generated from the JJS code format as documented by the community (see [docs/JJS-CODE-FORMAT.md](docs/JJS-CODE-FORMAT.md)). Nobody has loaded them in-game yet, and balance numbers are first guesses. If an import fails or a move feels off, tell me which slot and I will fix the generator.
+The codes are generated from the JJS code format as documented by the community (see [docs/JJS-CODE-FORMAT.md](docs/JJS-CODE-FORMAT.md)). The move lists are built from three published movesets — Yu in Persona 4 Arena Ultimax, Joker in Super Smash Bros. Ultimate, Makoto in Persona 3 Reload — but the codes themselves have not been loaded in-game, and balance numbers are first guesses. If an import fails or a move feels off, tell me which slot and I will fix the generator.
 
 ## Rebuilding
 
