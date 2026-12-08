@@ -48,7 +48,9 @@ def decode_pack(path):
     for i, m in enumerate(CODE.finditer(text)):
         name = title(text, m.start())
         try:
-            entries.append({"index": i, "name": name, "skills": jjs.decode(m.group())})
+            skills = jjs.decode(m.group())
+            entries.append({"index": i, "name": name, "skills": skills,
+                            "readable": jjs.expand(skills)})
         except Exception as err:  # noqa: BLE001 - one bad code must not fail the run
             errors.append((name, i, err))
     return entries, errors
@@ -100,7 +102,8 @@ def main():
         entries, errors = decode_pack(path)
         total += len(entries)
         (OUT / f"{path.stem}.json").write_text(json.dumps(
-            [{**e, "skills": jjs.expand(e["skills"])} for e in entries], indent=2) + "\n")
+            [{"index": e["index"], "name": e["name"], "skills": e["readable"]}
+             for e in entries], indent=2) + "\n")
         lines += [f"## {path.stem}", "",
                   f"{len(entries)} code(s) decoded, {len(errors)} failed.", ""]
         for e in entries:
