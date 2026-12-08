@@ -181,5 +181,5 @@ def build():
     S.append(awakening("Arsene", [1, 11], ARSENE,
                        "Arsene answers the Rebellion Gauge: faster, higher jump; Gun, Eiha, "
                        "Grappling Hook and Rebel's Guard all become their Arsene versions.",
-                       speed=1.2, accent=CURSE, sound=("blood", 4)))
+                       speed=1.2, accent=CURSE, sound=("blood", 4), figure=True))
     return S

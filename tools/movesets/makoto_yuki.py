@@ -115,5 +115,6 @@ def build():
     S.append(awakening("Messiah", [1, 11], MESSIAH,
                        "Awaken Messiah: Orpheus is torn apart and Thanatos comes out of him; "
                        "faster, higher jump, Armageddon unlocked.",
-                       speed=1.2, accent=ORPHEUS, sound=("fire", 6), summon="evoker"))
+                       speed=1.2, accent=ORPHEUS, sound=("fire", 6), summon="evoker",
+                       figure=True))
     return S

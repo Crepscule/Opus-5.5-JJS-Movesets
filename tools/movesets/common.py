@@ -13,9 +13,12 @@ SLASH_ROT = [(0, 0, 35), (0, 0, -35), (0, 0, 90), (0, 0, 0)]
 # --------------------------------------------------------------------------- sound, light
 
 
+GAIN = 0.4  # the library runs loud and moves stack several sounds: every SFX is scaled by this
+
+
 def snd(cat, i=0, vol=0.8, **kw):
     """One sound from the SFX library (the pick is deterministic, so builds do not drift)."""
-    return sfx(lib.pick(cat, i), volume=vol, **kw)
+    return sfx(lib.pick(cat, i), volume=round(vol * GAIN, 3), **kw)
 
 
 def blade(cat, i, vol=0.7, cloth=0.5):
@@ -95,6 +98,39 @@ def persona_aura(color, trail=None, time=0.7, pos=(0, 0, -3), height=10):
                  opacity=0.1, alt_opacity=0.8),
             visual("Energy Sparks", color=color, amount=8, size=2, time=time,
                    position=(pos[0], 3, pos[2]))]
+
+
+def persona_figure(color, time=0.8, pos=(0, 0, -3), lift=0.8, accent=None):
+    """A Persona built from Visual blocks: a robed body with a head, a halo, two arms and a
+    blade of light. Each part sits at a fixed offset from `pos` and rises by `lift` over `time`
+    (ALT POSITION). Sizes and offsets are estimates and were not checked in-game."""
+    x, y, z = pos
+
+    def at(dx, dy, dz=0):
+        return (x + dx, y + dy, z + dz)
+
+    def part(effect, off, size, alt, rot=(0, 0, 0), opacity=0.5, c=None, **kw):
+        p = at(*off)
+        return visual(effect, color=c or color, size=size, alt_size=alt, time=time, position=p,
+                      rotation=rot, opacity=opacity, alt_opacity=min(1, opacity + 0.4),
+                      alt_position=(p[0], p[1] + lift, p[2]), **kw)
+
+    head = at(0, 4.6, 0)
+    return [
+        visual("Circle Glow", color=color, size=5, alt_size=8, time=time, position=at(0, 0.2, 0),
+               opacity=0.15, alt_opacity=0.8, alt_position=(x, y + lift, z)),
+        part("Cylinder", (0, 2.4, 0), 2.6, 3.0, opacity=0.3),                       # robe
+        part("Cylinder", (0, 2.6, 0), 1.2, 1.4, c=(255, 255, 255), opacity=0.25),   # chest light
+        mesh(lib.SPHERE, color=color, size=1.1, alt_size=1.3, time=time, position=head,
+             alt_position=(head[0], head[1] + lift, head[2]), opacity=0.5, alt_opacity=0.9),
+        part("Ring", (0, 5.9, 0), 2.4, 2.8, opacity=0.8),                            # halo
+        part("Cylinder", (-1.5, 2.9, 0), 0.9, 1.0, rot=(0, 0, 12), opacity=0.4),    # left arm
+        part("Cylinder", (1.5, 2.9, 0), 0.9, 1.0, rot=(0, 0, -12), opacity=0.4),    # right arm
+        part("Beam", (2.6, 1.6, -0.5), 3.5, 4.5, rot=(0, 0, -35), c=accent or (255, 255, 255),
+             opacity=0.6),                                                          # blade
+        visual("Energy Sparks", color=color, amount=8, size=2, time=time, position=head,
+               alt_position=(head[0], head[1] + lift, head[2])),
+    ]
 
 
 def persona_strike(color, pos=(0, 0, 6), size=7, time=0.35, accent=None):
@@ -251,12 +287,13 @@ def aoe_pulse(color, effect, dmg, size=(22, 24, 22), pos=(0, 0, 8), stun=0.8,
 
 
 def awakening(name, anim_ids, color, tip, duration=40, speed=1.25, accent=None,
-              sound=("lightning", 6), summon="card"):
+              sound=("lightning", 6), summon="card", figure=False):
     """The install: summon, Persona behind the user, screen wash, lasting speed and jump."""
     call = evoker(color, accent) if summon == "evoker" else card_cut(color, accent=accent)
+    body = (persona_figure(color, time=1.2, pos=(0, 0, -3), lift=1.0, accent=accent) if figure
+            else persona_aura(color, trail=accent, time=1.2, pos=(0, 0, -3), height=14))
     line = [anim(anim_ids), snd(*sound, 1.0), snd("bass", 0, 1.0), state("IFrame", time=1.2),
-            *call, snd("speed", 2, 0.8),
-            *persona_aura(color, trail=accent, time=1.2, pos=(0, 0, -3), height=14),
+            *call, snd("speed", 2, 0.8), *body,
             visual("Circle Glow", color=color, size=10, alt_size=16, time=1.2,
                    opacity=0.2, alt_opacity=1),
             orb(color, 2, 22, time=1.2, pos=(0, 0, 0), inside_out=True),
