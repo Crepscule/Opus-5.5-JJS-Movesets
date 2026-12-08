@@ -13,16 +13,46 @@ IDs are used exactly as supplied. None were checked against Roblox, and a creato
 ## Mesh categories
 `impact`, `impact_extra` (three IDs that may be decals, not meshes), `explosions`, `wind_swings`, `spinning`, plus the two sphere meshes `SPHERE` and `INSIDE_OUT_SPHERE`. A mesh effect is a `VISUAL` node with `EFFECT: "Mesh"` and the mesh ID in `AMOUNT`.
 
+## What the reference packs use
+
+`references/SUMMARY.md` counts the effects in 30 other builders' codes. Across them the
+effect diet is narrow, and every pack leans on meshes:
+
+| Effect | Counts seen | Used here for |
+|---|---|---|
+| `Mesh` | 381, 195, 155, 113, 99, 76, 73, 56 | trails, the Persona, impacts, explosions |
+| `Clash` | 123, 65, 54, 21, 14 | contact light on a hit |
+| `Glow` | 72, 51, 37, 18, 13 | the quick per-hit flare |
+| `Melee Trail` | 47, 42, 32, 14, 12, 10, 6 | the plate over a sword swing |
+| `Mass Hit` | 40, 14, 5 | the weight behind a heavy hit |
+| `Field of View` | 55, 41, 22, 29 | camera pull on supers only |
+| `Screen Color` | 53, 51, 47, 25, 5 | screen wash on supers only |
+| `Wind Expand` | 126, 46, 23 | the air a swing leaves behind |
+| `Wind Ring` | 15, 2 | the ring a strong hit pushes out |
+| `Billboard` | 216, 54, 39, 34, 15, 13 | flat plates: a figure, a mask, a symbol |
+| `Weak Lightning` | 49, 4 | lightning arcs |
+| `Whirl Slash`, `Dismantle`, `Cleave` | 122, 76, 38 | circular and cutting slashes |
+
+Two habits follow from those numbers. An M1 code is a `Glow` plus a `Melee Trail` per hit and
+a `Wind Ring` on the last one, and a combat pack keeps `Screen Color` and `Field of View`
+for its supers. That is the recipe `tools/movesets/common.py` now builds: `glow()`,
+`melee_trail()`, `clash()`, `mass_hit()`, `wind_expand()`, `wind_ring()`, `whirl()`,
+`fov()` and `billboard()`.
+
 ## How the movesets use them
-- Every M1 plays a swing plus cloth sound, a wind-swing mesh trail and, on a confirmed hit,
-  its own impact sound, sparks and awakening gauge.
+- Every M1 plays a swing plus cloth sound, a Melee Trail mesh with a Glow on top, and on a
+  confirmed hit its own sound, a Clash, a Mass Hit and the awakening gauge.
 - A Persona action opens with the right summon (a card for Yu and Ren, the Evoker for
-  Makoto) and the Persona itself is a column, a turning silhouette mesh and drifting sparks.
-- Projectiles play a cast sound, carry a glued visual and, through a branch, a sound and a
-  light burst at the point of impact instead of at the caster.
-- Big moves show a ground ring warning first, then fire expanding spheres, an explosion mesh
-  and a blast sound for each wave.
-- Awakenings add a `bass` hit and an inside-out sphere around the user.
+  Makoto) and the Persona itself is a figure of Visual blocks: a coat, a masked head,
+  shoulders, a spear and the lightning around it, each part a fixed offset that lifts by
+  `ALT POSITION`.
+- Projectiles play a cast sound, carry a glued visual and, through a branch, land their
+  Clash, Mass Hit, sparks and ring at the projectile rather than at the caster.
+- Heavy moves add a Wind Expand or a Wind Ring; only supers add `Field of View` and
+  `Screen Color`, so the screen does not wash on every hit.
+- Awakenings add a quiet `bass` hit, the figure and a light pull of the camera.
+- Every sound is scaled by `GAIN` (0.4) in `snd()`, because the library runs loud and the
+  reference packs stack several sounds at once.
 - `pick()` is deterministic, so a rebuild gives the same code unless the generators change.
 
 ## Not yet used

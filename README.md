@@ -18,13 +18,15 @@ Each moveset folder holds `README.md` (move list and the code), `code.txt` (the 
 
 | Character | Game | Anime | Concept |
 |---|---|---|---|
-| Yu Narukami | [Persona 4](Games/Persona-4/Yu-Narukami) | [Persona 4 The Animation](Anime/Persona-4-The-Animation) | Katana and Izanagi, from the P4AU kit: Zio, Swift Strike (low slide), Raging Lion (overhead), Heroic Bravery (grab), Lightning Flash; awakens into Izanagi-no-Okami with Ziodyne and Myriad Truths |
+| Yu Narukami | [Persona 4](Games/Persona-4/Yu-Narukami) | [Persona 4 The Animation](Anime/Persona-4-The-Animation) | Katana and Izanagi, from the P4AU kit: Zio, Swift Strike (low slide), Raging Lion (overhead), Heroic Bravery (grab), Lightning Flash; Izanagi is built from Visual blocks; awakens into Izanagi-no-Okami with Ziodyne and Myriad Truths |
 | Makoto Yuki | [Persona 3](Games/Persona-3/Makoto-Yuki) | [Persona 3 The Movie](Anime/Persona-3-The-Movie) | Evoker summons with Orpheus and Thanatos: Agi, Mamudo, Shift and Cadenza; Thanatos on R; awakens into Messiah with Armageddon |
 | Ren Amamiya | [Persona 5](Games/Persona-5/Ren-Amamiya) | [Persona 5 The Animation](Anime/Persona-5-The-Animation) | Joker's Smash kit: knife, Gun, Eiha, Grappling Hook, Rebel's Guard, All-Out Attack; Arsene upgrades every special (Eigaon, Wings of Rebellion, Tetrakarn / Makarakarn) |
 
 Move lists follow each character's real moveset (see [docs/RESEARCH.md](docs/RESEARCH.md)
 for the sources and [docs/MOVESET-ANALYSIS.md](docs/MOVESET-ANALYSIS.md) for the move by
 move comparison). No moveset uses the Black Flash effect.
+
+Ryu Ishigori (Jujutsu Kaisen), a long-range zoning design written with the Skill Builder prompt, is in [`Games/Jujutsu-Shenanigans/Ryu-Ishigori/moveset.md`](Games/Jujutsu-Shenanigans/Ryu-Ishigori/moveset.md). It is a design document with no `code.txt` yet, since it has not been built or checked in-game.
 
 ## Honest status
 
