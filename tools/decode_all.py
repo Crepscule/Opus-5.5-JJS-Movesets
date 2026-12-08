@@ -4,11 +4,11 @@
 
 A pack is a .txt file in references/ holding one or more `KLUv/...` codes, with or without
 text around them: a single code, or a compilation of many. Each code is decoded on its own
-and named by the nearest heading above it (for example "\\Particle Temp\\").
+and named by the heading above it (for example "\\Particle Temp\\").
 
-Writes references/decoded/<pack>.json (a list: name, code index and the parsed skills) and
-references/SUMMARY.md (what each code is made of). A code that will not decode is reported
-with its error instead of failing the run, since a mangled paste is not worth a red build.
+Writes references/decoded/<pack>.json (a list: index, name and the readable skills) and
+references/SUMMARY.md (what each code is made of). Nothing here fails the run on one odd code
+or skill: a code that will not decode, or a summary that cannot be made, is reported instead.
 
 Nothing here feeds tools/build.py: the packs stay their authors' work, and this is how they
 get read (see references/README.md).
@@ -41,8 +41,19 @@ def title(text, start):
     return "untitled"
 
 
+def load_data(skill):
+    """A skill's DATA as a Python value. Most are JSON text; some arrive already parsed."""
+    raw = skill.get("DATA") if isinstance(skill, dict) else None
+    if isinstance(raw, str):
+        try:
+            return json.loads(raw)
+        except ValueError:
+            return raw
+    return raw
+
+
 def decode_pack(path):
-    """Every code in one pack: (entries, errors). Each entry is name, index and skills."""
+    """Every code in one pack: (entries, errors). Each entry is index, name, skills, readable."""
     text = path.read_text()
     entries, errors = [], []
     for i, m in enumerate(CODE.finditer(text)):
@@ -50,35 +61,46 @@ def decode_pack(path):
         try:
             skills = jjs.decode(m.group())
             entries.append({"index": i, "name": name, "skills": skills,
-                            "readable": jjs.expand(skills)})
+                            "readable": [{**s, "DATA": load_data(s)} for s in skills]})
         except Exception as err:  # noqa: BLE001 - one bad code must not fail the run
             errors.append((name, i, err))
     return entries, errors
 
 
 def nodes(data):
-    """Every node in one entry: its line plus every branch line."""
-    out = list(data.get("Line", []))
-    for branch in data.get("Branch", {}).values():
-        out += branch.get("Line", [])
-    return out
+    """Every node in one skill: its main line plus every branch line. DATA is usually an
+    object with Line and Branch, but some codes use a bare list of nodes or list branches."""
+    if isinstance(data, list):
+        return [n for n in data if isinstance(n, dict)]
+    if not isinstance(data, dict):
+        return []
+    out = list(data.get("Line") or [])
+    branches = data.get("Branch") or {}
+    for branch in (branches.values() if isinstance(branches, dict) else branches):
+        if isinstance(branch, dict):
+            out += branch.get("Line") or []
+        elif isinstance(branch, list):
+            out += branch
+    return [n for n in out if isinstance(n, dict)]
 
 
 def profile(skills):
     """What one code is made of: kinds, animation IDs, effects, sounds, slots."""
-    kinds = Counter(s.get("K_NAME", "?") for s in skills)
+    kinds = Counter(s.get("K_NAME", "?") if isinstance(s, dict) else "?" for s in skills)
     anims, effects, sounds, tags, slots = Counter(), Counter(), set(), set(), []
     for s in skills:
+        if not isinstance(s, dict):
+            continue
         slots.append((s.get("KEY"), s.get("NAME"), s.get("COOLDOWN", s.get("DURATION"))))
-        for n in nodes(json.loads(s["DATA"])):
-            kind = n["K_NAME"]
+        for n in nodes(load_data(s)):
+            kind = n.get("K_NAME")
             if kind == "ANIM":
-                anims[tuple(n.get("ANIM_USE", []))] += 1
+                anims[str(n.get("ANIM_USE"))] += 1
             elif kind == "VISUAL":
                 effects[n.get("EFFECT")] += 1
                 tag = n.get("PROJECTILE TAG")
                 if tag and tag != "nil":
-                    tags.add(tag)
+                    tags.add(str(tag))
             elif kind == "SFX":
                 sounds.add(n.get("ID"))
     return kinds, anims, effects, sounds, tags, slots
@@ -103,12 +125,17 @@ def main():
         total += len(entries)
         (OUT / f"{path.stem}.json").write_text(json.dumps(
             [{"index": e["index"], "name": e["name"], "skills": e["readable"]}
-             for e in entries], indent=2) + "\n")
+             for e in entries], indent=2, default=str) + "\n")
         lines += [f"## {path.stem}", "",
                   f"{len(entries)} code(s) decoded, {len(errors)} failed.", ""]
         for e in entries:
-            kinds, anims, effects, sounds, tags, slots = profile(e["skills"])
-            lines += [f"### {e['name']} (code {e['index'] + 1})", "",
+            label = f"### {e['name']} (code {e['index'] + 1})"
+            try:
+                kinds, anims, effects, sounds, tags, slots = profile(e["skills"])
+            except Exception as err:  # noqa: BLE001 - report it, keep going
+                lines += [label, "", f"Could not summarise: `{err}`.", ""]
+                continue
+            lines += [label, "",
                       f"- Entries: {summary_line(kinds)}",
                       f"- Animation IDs: {summary_line(Counter({str(k): v for k, v in anims.items()}))}",
                       f"- Effects: {summary_line(effects)}",
