@@ -1,7 +1,12 @@
 name: Decode reference packs
 
-# Manual only: it commits into references/, so it must not race the build workflow.
+# Runs when a pack or the decoder changes, or by hand. It commits into references/, which the
+# build workflow does not watch, and its own commit does not match these paths, so it cannot loop.
 on:
+  push:
+    paths:
+      - "references/*.txt"
+      - "tools/decode_all.py"
   workflow_dispatch:
 
 permissions:

@@ -1,15 +1,20 @@
-"""Decode every reference pack in references/ so a pack can be read move by move.
+"""Decode every reference pack in references/ so each code can be read move by move.
 
     python tools/decode_all.py
 
-Writes references/decoded/<name>.json (each entry with its DATA string parsed) and
-references/SUMMARY.md (what each pack is made of). A file that will not decode is reported
+A pack is a .txt file in references/ holding one or more `KLUv/...` codes, with or without
+text around them: a single code, or a compilation of many. Each code is decoded on its own
+and named by the nearest heading above it (for example "\\Particle Temp\\").
+
+Writes references/decoded/<pack>.json (a list: name, code index and the parsed skills) and
+references/SUMMARY.md (what each code is made of). A code that will not decode is reported
 with its error instead of failing the run, since a mangled paste is not worth a red build.
 
 Nothing here feeds tools/build.py: the packs stay their authors' work, and this is how they
 get read (see references/README.md).
 """
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -21,6 +26,32 @@ import jjs  # noqa: E402
 
 SOURCES = ROOT / "references"
 OUT = SOURCES / "decoded"
+CODE = re.compile(r"KLUv/[A-Za-z0-9+/=]+")
+NOT_A_TITLE = ("Hello", "If your", "Note", "Updated", "Discord", "TikTok", "YouTube", "Links",
+               "https", "Anoncement", "Need someone")
+
+
+def title(text, start):
+    """The nearest line above a code that reads as its title (a heading, not a sentence)."""
+    for line in reversed(text[:start].splitlines()):
+        name = line.strip().strip("\\").strip()
+        if name and len(name) <= 80 and not name.startswith(NOT_A_TITLE) \
+                and not CODE.match(name):
+            return name
+    return "untitled"
+
+
+def decode_pack(path):
+    """Every code in one pack: (entries, errors). Each entry is name, index and skills."""
+    text = path.read_text()
+    entries, errors = [], []
+    for i, m in enumerate(CODE.finditer(text)):
+        name = title(text, m.start())
+        try:
+            entries.append({"index": i, "name": name, "skills": jjs.decode(m.group())})
+        except Exception as err:  # noqa: BLE001 - one bad code must not fail the run
+            errors.append((name, i, err))
+    return entries, errors
 
 
 def nodes(data):
@@ -32,7 +63,7 @@ def nodes(data):
 
 
 def profile(skills):
-    """What one pack is made of: kinds, animation IDs, effects, sounds, slots."""
+    """What one code is made of: kinds, animation IDs, effects, sounds, slots."""
     kinds = Counter(s.get("K_NAME", "?") for s in skills)
     anims, effects, sounds, tags, slots = Counter(), Counter(), set(), set(), []
     for s in skills:
@@ -64,31 +95,32 @@ def main():
              "into a moveset; see [README.md](README.md).", ""]
     if not packs:
         lines += ["No pack has been saved yet: see [README.md](README.md) for the format.", ""]
+    total = 0
     for path in packs:
-        try:
-            skills = jjs.decode(path.read_text())
-            (OUT / f"{path.stem}.json").write_text(
-                json.dumps(jjs.expand(skills), indent=2) + "\n")
-            kinds, anims, effects, sounds, tags, slots = profile(skills)
-        except Exception as err:  # noqa: BLE001 - a bad paste must not fail the run
-            lines += [f"## {path.stem}", "",
-                      f"Could not decode: `{err}`. Save the whole `KLUv/...` string and "
-                      "nothing else.", ""]
-            continue
+        entries, errors = decode_pack(path)
+        total += len(entries)
+        (OUT / f"{path.stem}.json").write_text(json.dumps(
+            [{**e, "skills": jjs.expand(e["skills"])} for e in entries], indent=2) + "\n")
         lines += [f"## {path.stem}", "",
-                  f"- Entries: {summary_line(kinds)}",
-                  f"- Animation IDs: {summary_line(Counter({str(k): v for k, v in anims.items()}))}",
-                  f"- Effects: {summary_line(effects)}",
-                  f"- Sound IDs: {len(sounds)} distinct",
-                  f"- Projectile tags: {', '.join(sorted(tags)) or 'none'}",
-                  "",
-                  "| Slot | Entry | Cooldown or duration |",
-                  "|---|---|---|",
-                  *[f"| {key if key is not None else '-'} | {name} | {cd if cd is not None else '-'} |"
-                    for key, name, cd in slots],
-                  ""]
+                  f"{len(entries)} code(s) decoded, {len(errors)} failed.", ""]
+        for e in entries:
+            kinds, anims, effects, sounds, tags, slots = profile(e["skills"])
+            lines += [f"### {e['name']} (code {e['index'] + 1})", "",
+                      f"- Entries: {summary_line(kinds)}",
+                      f"- Animation IDs: {summary_line(Counter({str(k): v for k, v in anims.items()}))}",
+                      f"- Effects: {summary_line(effects)}",
+                      f"- Sound IDs: {len(sounds)} distinct",
+                      f"- Projectile tags: {', '.join(sorted(tags)) or 'none'}",
+                      "",
+                      "| Slot | Entry | Cooldown or duration |",
+                      "|---|---|---|",
+                      *[f"| {key if key is not None else '-'} | {name} | {cd if cd is not None else '-'} |"
+                        for key, name, cd in slots],
+                      ""]
+        for name, index, err in errors:
+            lines += [f"- {name} (code {index + 1}): could not decode (`{err}`).", ""]
     (SOURCES / "SUMMARY.md").write_text("\n".join(lines))
-    print(f"decoded {len(packs)} pack(s) into {OUT.relative_to(ROOT)}")
+    print(f"decoded {total} code(s) from {len(packs)} pack(s) into {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
