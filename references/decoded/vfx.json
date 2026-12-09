@@ -1,0 +1,5006 @@
+[
+  {
+    "index": 0,
+    "name": "untitled",
+    "skills": [
+      {
+        "ADD": false,
+        "NAME": "Mesh",
+        "K_NAME": "SKILL",
+        "KEY": 31,
+        "COOLDOWN": 0.15,
+        "DATA": null
+      },
+      {
+        "ADD": false,
+        "NAME": "Galaxy/Hollow Purple/IDK/TBH I dont really like this one",
+        "K_NAME": "SKILL",
+        "KEY": 1,
+        "DATA": {
+          "Line": [
+            {
+              "OPACITY": 0.363,
+              "TEXTURE": 8663278927,
+              "ALT COLOR": "195, 99, 255",
+              "COLOR": "195, 99, 255",
+              "ALT SIZE": 12,
+              "TIME": 0.24,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 8030746658,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 12,
+              "TIME": 0.24,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "TEXTURE": 1084982817,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 10,
+              "TIME": 0.24,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 8663278927,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 12,
+              "TIME": 0.24,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 113398526623218,
+              "ALT OPACITY": 0.3,
+              "COLOR": "195, 99, 255",
+              "ALT SIZE": 10,
+              "TIME": 0.24,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "195, 99, 255"
+            },
+            {
+              "TEXTURE": 78390022776249,
+              "ALT OPACITY": 0.7,
+              "COLOR": "195, 99, 255",
+              "ALT SIZE": 10,
+              "TIME": 0.24,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "195, 99, 255"
+            },
+            {
+              "OPACITY": 0.2,
+              "TEXTURE": 13869207552,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 13,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "OPACITY": 0.1,
+              "TEXTURE": 13869207552,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 11.5,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 13869207552,
+              "ALT COLOR": "195, 99, 255",
+              "COLOR": "195, 99, 255",
+              "ALT SIZE": 10,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TIME": 0.05,
+              "K_NAME": "WAIT"
+            },
+            {
+              "LOOP BACK": 9,
+              "LOOP AMOUNT": 0,
+              "K_NAME": "LOOP"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Orb/Hit",
+        "K_NAME": "SKILL",
+        "KEY": 2,
+        "DATA": {
+          "Line": [
+            {
+              "OPACITY": 0.763,
+              "TEXTURE": 110565513875210,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.8,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.763,
+              "TEXTURE": 110565513875210,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 10,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.763,
+              "TEXTURE": 110565513875210,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 15,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.763,
+              "TEXTURE": 107577948223334,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 15,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.763,
+              "TEXTURE": 107577948223334,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 20,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.9,
+              "TEXTURE": 82431051811025,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 10,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.5,
+              "TEXTURE": 109474863702604,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT SIZE": 10,
+              "TIME": 0.17,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 9,
+              "OPACITY": 0.5,
+              "TEXTURE": 18863726865,
+              "ALT COLOR": "46, 171, 255",
+              "COLOR": "46, 171, 255",
+              "ALT SIZE": 0,
+              "TIME": 0.178,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 10,
+              "OPACITY": 0.5,
+              "TEXTURE": 18863726865,
+              "ALT COLOR": "12, 105, 255",
+              "COLOR": "12, 105, 255",
+              "ALT SIZE": 0,
+              "TIME": 0.178,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 11,
+              "OPACITY": 0.7,
+              "TEXTURE": 18863726865,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 0,
+              "TIME": 0.178,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 8,
+              "OPACITY": 0.5,
+              "TEXTURE": 18863726865,
+              "ALT COLOR": "46, 171, 255",
+              "COLOR": "46, 171, 255",
+              "ALT SIZE": 0,
+              "TIME": 0.178,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 9,
+              "OPACITY": 0.5,
+              "TEXTURE": 18863726865,
+              "ALT COLOR": "12, 105, 255",
+              "COLOR": "12, 105, 255",
+              "ALT SIZE": 0,
+              "TIME": 0.178,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 10,
+              "OPACITY": 0.7,
+              "TEXTURE": 18863726865,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 0,
+              "TIME": 0.178,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 14764205195,
+              "ALT COLOR": "46, 171, 255",
+              "COLOR": "46, 171, 255",
+              "ALT SIZE": 10,
+              "TIME": 0.119,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 14764205195,
+              "ALT COLOR": "46, 171, 255",
+              "COLOR": "46, 171, 255",
+              "ALT SIZE": 15,
+              "TIME": 0.119,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.7,
+              "OPACITY": 0.8,
+              "ALT COLOR": "46, 171, 255",
+              "COLOR": "46, 171, 255",
+              "AMOUNT": 14,
+              "ALT SIZE": 0,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "360 Wind",
+              "ALT OPACITY": 1
+            },
+            {
+              "TIME": 0.01,
+              "K_NAME": "WAIT"
+            },
+            {
+              "TAG": "stars start here",
+              "K_NAME": "TAG",
+              "TIME": 0.01
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.1,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "ALT POSITION": "5, 0, 0",
+              "ALT SIZE": 12,
+              "TIME": 1.34,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT POSITION": "5, 0, 0",
+              "ALT SIZE": 13,
+              "TIME": 1.34,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.1,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "ALT POSITION": "5, 3, 0",
+              "ALT SIZE": 12,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT POSITION": "5, 3, 0",
+              "ALT SIZE": 13,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.1,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "ALT POSITION": "6, -4, 0",
+              "ALT SIZE": 12,
+              "TIME": 1.55,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT POSITION": "6, -4, 0",
+              "ALT SIZE": 13,
+              "TIME": 1.55,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "TIME": 0.01,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.1,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "ALT POSITION": "-5, 0, 0",
+              "ALT SIZE": 12,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT POSITION": "-5, 0, 0",
+              "ALT SIZE": 13,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.1,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "ALT POSITION": "-5, 4, 0",
+              "ALT SIZE": 12,
+              "TIME": 0.889,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT POSITION": "-5, 4, 0",
+              "ALT SIZE": 13,
+              "TIME": 0.889,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.1,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "ALT POSITION": "-5, -6, 0",
+              "ALT SIZE": 12,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT POSITION": "-5, -6, 0",
+              "ALT SIZE": 13,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.1,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "ALT POSITION": "0, -7, 0",
+              "ALT SIZE": 12,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT POSITION": "0, -7, 0",
+              "ALT SIZE": 13,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.1,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "ALT POSITION": "0, 5, 0",
+              "ALT SIZE": 12,
+              "TIME": 0.75,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 17062454564,
+              "ALT OPACITY": 1,
+              "COLOR": "46, 171, 255",
+              "ALT POSITION": "0, 5, 0",
+              "ALT SIZE": 13,
+              "TIME": 0.75,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "46, 171, 255"
+            },
+            {
+              "TAG": "stars end here",
+              "K_NAME": "TAG",
+              "TIME": 0.01
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "mid jump mesh",
+        "K_NAME": "SKILL",
+        "KEY": 3,
+        "DATA": {
+          "Line": [
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 12626696979,
+              "ALT ROTATION": "0, 170, 0",
+              "ALT POSITION": "0, 1, 0",
+              "ALT SIZE": 15,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 12626696979,
+              "ALT ROTATION": "0, -90, 0",
+              "ALT POSITION": "0, 1, 0",
+              "ALT SIZE": 5,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 2,
+              "OPACITY": 1,
+              "ALT OPACITY": 0.8,
+              "AMOUNT": 4681227436,
+              "ALT ROTATION": "0, 90, 0",
+              "ALT POSITION": "0, -2, 0",
+              "ALT SIZE": 0,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.8,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4681227436,
+              "ALT ROTATION": "0, 90, 0",
+              "ALT POSITION": "0, -2, 0",
+              "ALT SIZE": 35,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.8,
+              "TEXTURE": 10261810912,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "2, 0, 0",
+              "ALT SIZE": 10,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 180, 90.586"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 77053510433504,
+              "ALT POSITION": "0, -5, 0",
+              "ALT SIZE": 10,
+              "TIME": 0.35,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.9,
+              "TEXTURE": 10261810912,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "2, 0, 0",
+              "ALT SIZE": 10,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 180, 90.586"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.8,
+              "TEXTURE": 10261810912,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "0.1, 0, 0",
+              "ALT SIZE": 8,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 180, 90.586"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.3
+      },
+      {
+        "ADD": false,
+        "NAME": "mid smash mesh",
+        "K_NAME": "SKILL",
+        "KEY": 4,
+        "DATA": {
+          "Line": [
+            {
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 12626696979,
+              "ALT ROTATION": "0, -180, 0",
+              "ALT POSITION": "0, 5, 0",
+              "ALT SIZE": 13,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 180, 0"
+            },
+            {
+              "OPACITY": 0.8,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4316118084,
+              "POSITION": "0, 8, 0",
+              "ALT POSITION": "0, -24, 0",
+              "ALT SIZE": 0,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 1.5,
+              "OPACITY": 0.8,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4316118084,
+              "POSITION": "0, 8, 0",
+              "ALT POSITION": "0, -24, 0",
+              "ALT SIZE": 0,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.95,
+              "TEXTURE": 113456849366216,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "POSITION": "0, 5, 0",
+              "ALT SIZE": 8,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "-0.51, -120.004, 90.296"
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.95,
+              "TEXTURE": 113456849366216,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "-15, 0, 0",
+              "ALT SIZE": 8,
+              "TIME": 0.7,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "-0.51, -120.004, 90.296"
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.5,
+              "ALT OPACITY": 1,
+              "AMOUNT": 77053510433504,
+              "ALT POSITION": "0, -5, 0",
+              "ALT SIZE": 8.5,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4681227436,
+              "ALT ROTATION": "0, 180, 0",
+              "ALT POSITION": "0, 2, 0",
+              "ALT SIZE": 20,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0.3
+      },
+      {
+        "ADD": false,
+        "NAME": "dash/lunge/move mesh?",
+        "K_NAME": "SKILL",
+        "KEY": 5,
+        "DATA": {
+          "Line": [
+            {
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.2,
+              "ALT OPACITY": 1,
+              "AMOUNT": 750305703,
+              "ALT POSITION": "0, 12, 0",
+              "ALT SIZE": 20,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "SIZE": 0.15,
+              "OPACITY": 0.5,
+              "ALT OPACITY": 1,
+              "AMOUNT": 5922912119,
+              "ALT ROTATION": "0, 180, 0",
+              "ALT POSITION": "0, -20, 0",
+              "ALT SIZE": 70,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "SIZE": 0.15,
+              "OPACITY": 0.5,
+              "ALT OPACITY": 1,
+              "AMOUNT": 5512006177,
+              "ALT POSITION": "9, 0, 0",
+              "ALT SIZE": 7,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, -90, 0"
+            },
+            {
+              "SIZE": 0.15,
+              "OPACITY": 0.5,
+              "ALT OPACITY": 1,
+              "AMOUNT": 5922651859,
+              "ALT ROTATION": "90, 0, 0",
+              "ALT POSITION": "9, 0, 0",
+              "ALT SIZE": 15,
+              "TIME": 0.55,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, -90, 0"
+            },
+            {
+              "OPACITY": 0.5,
+              "ALT OPACITY": 1,
+              "AMOUNT": 5862667871,
+              "ALT ROTATION": "0, 40, 0",
+              "ALT POSITION": "0, 5, 0",
+              "ALT SIZE": 10,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 90, 90"
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.94,
+              "ALT OPACITY": 1,
+              "AMOUNT": 5922652307,
+              "ALT ROTATION": "0, 90, 0",
+              "POSITION": "0, 0, 15",
+              "ALT POSITION": "0, 5, -15",
+              "ALT SIZE": 100,
+              "TIME": 0.7,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 90, 90"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.3
+      },
+      {
+        "ADD": false,
+        "NAME": "vanish/flashstep?",
+        "K_NAME": "SKILL",
+        "KEY": 6,
+        "DATA": {
+          "Line": [
+            {
+              "OPACITY": 1,
+              "ALT OPACITY": 1,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Visibility"
+            },
+            {
+              "SIZE": "0.1, 0.1, 0.1",
+              "SPEED": 0.1,
+              "CAN KILL": false,
+              "STUN": 0,
+              "DAMAGE": 0,
+              "CANCEL ENEMY": false,
+              "K_NAME": "PROJECTILE",
+              "PROJECTILE TAG": "lie",
+              "360 BLOCK": true
+            },
+            {
+              "OPACITY": 0.3,
+              "TEXTURE": 92274582274139,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 4.5,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 92274582274139,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 5,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.3,
+              "OPACITY": 0.45,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 7,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "360 Wind",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 140354488558853,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "TEXTURE": 140354488558853,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 5,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "TEXTURE": 140354488558853,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 5,
+              "TIME": 0.25,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "TEXTURE": 140354488558853,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 8,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "TEXTURE": 7531470935,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "ALT POSITION": "0, 10, 0",
+              "ALT SIZE": 5,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "TEXTURE": 7531470935,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "POSITION": "0, 2, 0",
+              "ALT POSITION": "0, 6, 0",
+              "ALT SIZE": 5,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "TEXTURE": 83764901566117,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "ALT SIZE": 4,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "OPACITY": 0.6,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "ALT SIZE": 3,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "lie",
+              "EFFECT": "Wind Ring",
+              "ALT OPACITY": 1,
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "K_NAME": "STATE",
+              "STATE": "SpeedMultiplier",
+              "VALUE": 2,
+              "TIME": 0.4
+            },
+            {
+              "TIME": 0.4,
+              "K_NAME": "WAIT"
+            },
+            {
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Visibility"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "POSITION": "0, -3, 0",
+              "ALT POSITION": "0, 0.2, 0",
+              "ALT SIZE": 2,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "POSITION": "0, -3, 0",
+              "ALT POSITION": "0, 0.2, 0",
+              "ALT SIZE": 4,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring",
+              "ROTATION": "90, 0, 0"
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0
+      },
+      {
+        "ADD": false,
+        "NAME": "YES you get more hit effects",
+        "K_NAME": "SKILL",
+        "KEY": 7,
+        "DATA": {
+          "Line": [
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 138995908666352,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 5,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 138995908666352,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 5,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 138995908666352,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 138995908666352,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 138995908666352,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 75168937495998,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 75168937495998,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 75168937495998,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 70517639970628,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 70517639970628,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 70517639970628,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 70517639970628,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 93849362060421,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 93849362060421,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 93849362060421,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 93849362060421,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.9,
+              "TEXTURE": 78970285426692,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.9,
+              "TEXTURE": 78970285426692,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 7,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.9,
+              "TEXTURE": 78970285426692,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 5,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.9,
+              "TEXTURE": 78970285426692,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 7,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.9,
+              "TEXTURE": 78970285426692,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 7,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.75,
+              "TEXTURE": 98164247247800,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 7,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 106702532889632,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 133883594781393,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 106666573243094,
+              "ALT OPACITY": 0.9,
+              "ALT SIZE": 6,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0
+      },
+      {
+        "ADD": false,
+        "NAME": "glare/shine",
+        "K_NAME": "SKILL",
+        "KEY": 8,
+        "DATA": {
+          "Line": [
+            {
+              "OPACITY": 0.3,
+              "TEXTURE": 91152717798125,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.5,
+              "TEXTURE": 91152717798125,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 84141547042203,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 14,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 2.5,
+              "OPACITY": 1,
+              "TEXTURE": 75470123687011,
+              "ALT SIZE": 2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0
+      },
+      {
+        "ADD": false,
+        "NAME": "hit pew magic/reversal shot",
+        "K_NAME": "SKILL",
+        "KEY": 9,
+        "DATA": {
+          "Line": [
+            {
+              "OPACITY": 0.3,
+              "TEXTURE": 16699724016,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.3,
+              "TEXTURE": 14078271688,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.3,
+              "TEXTURE": 12957162958,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.3,
+              "TEXTURE": 12957162958,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.7,
+              "TEXTURE": 14029172882,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.7,
+              "TEXTURE": 14029172882,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.7,
+              "TEXTURE": 14029172882,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.7,
+              "TEXTURE": 129214390501092,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 4,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.7,
+              "TEXTURE": 129214390501092,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.7,
+              "TEXTURE": 136062930464133,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.5,
+              "TEXTURE": 136062930464133,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 8,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 18544164585,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 13,
+              "TIME": 0.12,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 4,
+              "OPACITY": 0.3,
+              "TEXTURE": 18544207613,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 2.5,
+              "TIME": 0.12,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.5,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Beams"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0
+      },
+      {
+        "ADD": false,
+        "NAME": "this mesh couldve looked better if it wasnt for tze",
+        "K_NAME": "SKILL",
+        "KEY": 10,
+        "DATA": {
+          "Line": [
+            {
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.85,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4681344912,
+              "POSITION": "0, 0, 40",
+              "ALT POSITION": "0, 60, -40",
+              "ALT SIZE": 350,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.85,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4681344912,
+              "POSITION": "0, 0, 40",
+              "ALT POSITION": "0, 60, -40",
+              "ALT SIZE": 300,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "SIZE": 0.06,
+              "OPACITY": 0.7,
+              "TEXTURE": 10269759573,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "POSITION": "0, 0, 40",
+              "ALT POSITION": "45, 0, -40",
+              "ALT SIZE": 20,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, -90, 180"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.7,
+              "TEXTURE": 10269759573,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "POSITION": "0, 0, 40",
+              "ALT POSITION": "45, 0, -40",
+              "ALT SIZE": 140,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, -90, 180"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.7,
+              "TEXTURE": 133199860342336,
+              "ALT OPACITY": 1,
+              "AMOUNT": 14532716061,
+              "POSITION": "0, 0, 25",
+              "ALT POSITION": "0, -39, -25",
+              "ALT SIZE": 140,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 90, -90"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.7,
+              "TEXTURE": 81392234201815,
+              "ALT OPACITY": 1,
+              "AMOUNT": 14532716061,
+              "ALT POSITION": "0, 40, 0",
+              "ALT SIZE": 300,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 90, -90"
+            },
+            {
+              "SIZE": 0.0005,
+              "OPACITY": 0.8,
+              "ALT OPACITY": 1,
+              "AMOUNT": 750305703,
+              "POSITION": "0, 0, 10",
+              "ALT POSITION": "0, -10, -10",
+              "ALT SIZE": 300,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "90, 180, 0"
+            },
+            {
+              "SIZE": 0.0005,
+              "OPACITY": 0.8,
+              "ALT OPACITY": 1,
+              "AMOUNT": 750305703,
+              "POSITION": "0, -3, 0",
+              "ALT POSITION": "0, 20, 0",
+              "ALT SIZE": 300,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "90, 180, 0"
+            },
+            {
+              "SIZE": 0.0005,
+              "OPACITY": 0.8,
+              "ALT OPACITY": 1,
+              "AMOUNT": 750305703,
+              "ALT POSITION": "0, -5, 0",
+              "ALT SIZE": 300,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "90, 180, 0"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "magic/target/earth/green/grass wonder?",
+        "K_NAME": "SKILL",
+        "KEY": 11,
+        "DATA": {
+          "Line": [
+            {
+              "DAMAGE": 0,
+              "SPEED": 0.1,
+              "CAN KILL": false,
+              "CONTINUE": true,
+              "STUN": 0,
+              "CANCEL ENEMY": false,
+              "SIZE": "0.1, 0.1, 0.1",
+              "K_NAME": "PROJECTILE",
+              "PROJECTILE TAG": "pro"
+            },
+            {
+              "SIZE": 4,
+              "ALT COLOR": "30, 70, 20",
+              "COLOR": "85, 255, 110",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Cursed Energy"
+            },
+            {
+              "SIZE": 3,
+              "ALT COLOR": "150, 150, 150",
+              "COLOR": "43, 67, 150",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Cursed Energy"
+            },
+            {
+              "TEXTURE": 109660950482140,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 113443712420041,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 113443712420041,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 60,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 109660950482140,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "TIME": 0.75,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TEXTURE": 109660950482140,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 6,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard"
+            },
+            {
+              "OPACITY": 0.2,
+              "TEXTURE": 125422171811940,
+              "ALT OPACITY": 1,
+              "COLOR": "65, 111, 30",
+              "ALT SIZE": 5,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "65, 111, 30"
+            },
+            {
+              "OPACITY": 0.2,
+              "TEXTURE": 125422171811940,
+              "ALT OPACITY": 1,
+              "COLOR": "65, 111, 30",
+              "ALT SIZE": 4,
+              "TIME": 0.25,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "65, 111, 30"
+            },
+            {
+              "TEXTURE": 90678880393639,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 5,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 90678880393639,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 5,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 90678880393639,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 5,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 90678880393639,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 6.5,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "TEXTURE": 90678880393639,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 7.5,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 5,
+              "TEXTURE": 124695572181738,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 1.2,
+              "TIME": 0.45,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 124695572181738,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 60,
+              "TIME": 0.45,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 124695572181738,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 50,
+              "TIME": 0.45,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 124695572181738,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 25,
+              "TIME": 0.45,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 124695572181738,
+              "ALT COLOR": "85, 255, 110",
+              "ALT SIZE": 25,
+              "TIME": 0.25,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.3,
+              "ALT COLOR": "43, 67, 150",
+              "COLOR": "98, 145, 255",
+              "ALT SIZE": 6,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Circle Glow",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.2,
+              "ALT OPACITY": 1,
+              "COLOR": "98, 145, 255",
+              "ALT SIZE": 5,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "pro",
+              "EFFECT": "Circle Glow",
+              "ALT COLOR": "43, 67, 150"
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Green/star/step/idk",
+        "K_NAME": "SKILL",
+        "KEY": 12,
+        "DATA": {
+          "Line": [
+            {
+              "DAMAGE": 0,
+              "SPEED": 0.1,
+              "CAN KILL": false,
+              "BLOCKABLE": false,
+              "CONTINUE": true,
+              "STUN": 0,
+              "CANCEL ENEMY": false,
+              "SIZE": "0.1, 0.1, 0.1",
+              "K_NAME": "PROJECTILE",
+              "PROJECTILE TAG": "step1"
+            },
+            {
+              "SIZE": 5,
+              "TEXTURE": 18601496949,
+              "ALT COLOR": "96, 255, 181",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 0,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 5,
+              "TEXTURE": 18601496949,
+              "ALT COLOR": "96, 255, 181",
+              "COLOR": "96, 255, 181",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 0,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.5,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 15,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Energy Sparks"
+            },
+            {
+              "SIZE": 0.5,
+              "ALT COLOR": "23, 182, 97",
+              "COLOR": "23, 182, 97",
+              "AMOUNT": 15,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Energy Sparks"
+            },
+            {
+              "SIZE": 0.05,
+              "TEXTURE": 18601496949,
+              "ALT COLOR": "23, 182, 97",
+              "COLOR": "23, 182, 97",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 100,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.05,
+              "TEXTURE": 129553614573641,
+              "ALT COLOR": "129553614274560, 0, 0",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.05,
+              "TEXTURE": 129553614573641,
+              "ALT COLOR": "23, 182, 97",
+              "COLOR": "23, 182, 97",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 1.56,
+              "TIME": 0.7,
+              "ROTATION": "90, 0, 0",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Wind Ring",
+              "K_NAME": "VISUAL"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "VISUAL TAG": "nil",
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Wind Ring",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "SIZE": 0.025,
+              "OPACITY": 0.95,
+              "ALT OPACITY": 1,
+              "AMOUNT": 5,
+              "ALT SIZE": 8,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "360 Wind"
+            },
+            {
+              "SIZE": 0.2,
+              "ALT OPACITY": 1,
+              "COLOR": "33, 198, 143",
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Ring",
+              "ALT COLOR": "33, 198, 143"
+            },
+            {
+              "SIZE": 0.3,
+              "OPACITY": 0.3,
+              "ALT OPACITY": 1,
+              "COLOR": "33, 198, 143",
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Star",
+              "ALT COLOR": "33, 198, 143"
+            },
+            {
+              "SIZE": 0.3,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Star",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "SIZE": 0.06,
+              "ALT COLOR": "33, 198, 143",
+              "COLOR": "33, 198, 143",
+              "AMOUNT": 7,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Weak Lightning"
+            },
+            {
+              "SIZE": 0.05,
+              "TEXTURE": 16718928993,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 100,
+              "TIME": 0.17,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.05,
+              "TEXTURE": 15773880634,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 100,
+              "TIME": 0.17,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 5,
+              "OPACITY": 0.1,
+              "TEXTURE": 15755452799,
+              "ALT COLOR": "23, 182, 97",
+              "COLOR": "23, 182, 97",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 0.1,
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "EASING STYLE": "Quad",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 16734327167,
+              "ALT COLOR": "23, 182, 97",
+              "COLOR": "23, 182, 97",
+              "EASING STYLE": "Quad",
+              "ALT SIZE": 50,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "VISUAL TAG": "nil",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 5,
+              "OPACITY": 1,
+              "TEXTURE": 14680194852,
+              "ALT COLOR": "23, 182, 97",
+              "COLOR": "23, 182, 97",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 0,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "EASING STYLE": "Quad",
+              "ALT OPACITY": 0.5
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 125599001294511,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.117,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "EASING STYLE": "Quad",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 125599001294511,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.117,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "EASING STYLE": "Quad",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.7,
+              "TEXTURE": 99188828191044,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.117,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "EASING STYLE": "Quad",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 86909596823538,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.117,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "EASING STYLE": "Quad",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.4,
+              "TEXTURE": 140362134524123,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "EASING STYLE": "Quad",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.5,
+              "TEXTURE": 126755071876766,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 100,
+              "TIME": 0.24,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.7,
+              "TEXTURE": 70839003017395,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 70,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.05,
+              "TEXTURE": 112139255789515,
+              "ALT OPACITY": 1,
+              "COLOR": "9, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 100,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "9, 0, 0"
+            },
+            {
+              "TIME": 0.1,
+              "K_NAME": "WAIT"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "slam/mesh idk",
+        "K_NAME": "SKILL",
+        "KEY": 13,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.8,
+              "ALT OPACITY": 1,
+              "AMOUNT": 7430299023,
+              "ALT ROTATION": "0, 60, 0",
+              "ALT POSITION": "0, 1, 0",
+              "ALT SIZE": 2600,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.8,
+              "TEXTURE": 18280512172,
+              "ALT OPACITY": 1,
+              "AMOUNT": 7423457269,
+              "ALT ROTATION": "0, 60, 0",
+              "POSITION": "0, -2.5, 0",
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 2000,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.8,
+              "TEXTURE": 18280512172,
+              "ALT OPACITY": 1,
+              "AMOUNT": 7423457269,
+              "POSITION": "0, -7, 0",
+              "ALT POSITION": "0, -1, 0",
+              "ALT SIZE": 2000,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.9,
+              "TEXTURE": 18281242962,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 15,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 0, 90"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.9,
+              "TEXTURE": 18281242962,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 10,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 0, 90"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.8,
+              "TEXTURE": 81392234201815,
+              "ALT OPACITY": 1,
+              "AMOUNT": 14532716061,
+              "POSITION": "0, -7, 0",
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 550,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.95,
+              "TEXTURE": 81392234201815,
+              "ALT OPACITY": 1,
+              "AMOUNT": 14532716061,
+              "POSITION": "0, -7, 0",
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 550,
+              "TIME": 0.85,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "mesh/wind/woosh/slam",
+        "K_NAME": "SKILL",
+        "KEY": 14,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.8,
+              "TEXTURE": 10269759573,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "-30, 0, 0",
+              "ALT SIZE": 15,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, -90, 180"
+            },
+            {
+              "OPACITY": 0.8,
+              "ALT COLOR": "255, 0, 0",
+              "COLOR": "105, 0, 0",
+              "AMOUNT": 514529158,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 40,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT OPACITY": 1
+            },
+            {
+              "OPACITY": 0.8,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 514529158,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 35,
+              "TIME": 0.12,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT OPACITY": 1
+            },
+            {
+              "OPACITY": 0.9,
+              "TEXTURE": 115035058739369,
+              "ALT OPACITY": 1,
+              "AMOUNT": 97824552785350,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "-1.118, -0.307, -92.222"
+            },
+            {
+              "OPACITY": 0.9,
+              "TEXTURE": 115035058739369,
+              "ALT OPACITY": 1,
+              "AMOUNT": 97824552785350,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "-1.118, -0.307, -92.222"
+            },
+            {
+              "SIZE": 1.3,
+              "OPACITY": 0.95,
+              "TEXTURE": 115035058739369,
+              "ALT OPACITY": 1,
+              "AMOUNT": 97824552785350,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 20,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "-1.118, -0.307, -92.222"
+            },
+            {
+              "SIZE": 1.3,
+              "OPACITY": 0.95,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4920625565,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 20,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.9,
+              "TEXTURE": 137063414834491,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT ROTATION": "90, 0, 0",
+              "ALT POSITION": "10, 0, 0",
+              "ALT SIZE": 100,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, -90, 0"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.9,
+              "TEXTURE": 133199860342336,
+              "ALT OPACITY": 1,
+              "AMOUNT": 14532716061,
+              "POSITION": "0, 0, 25",
+              "ALT POSITION": "0, -39, -25",
+              "ALT SIZE": 140,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, 90, -90"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.9,
+              "TEXTURE": 133199860342336,
+              "ALT OPACITY": 1,
+              "AMOUNT": 14532716061,
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 400,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.9,
+              "TEXTURE": 94564248678123,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "10, 0, 0",
+              "ALT SIZE": 100,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0, -90, 0"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.7,
+              "TEXTURE": 89274145980414,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "10, 0, 0",
+              "ALT SIZE": 100,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT COLOR": "0, 0, 0",
+              "ROTATION": "0, -90, 0"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.9,
+              "TEXTURE": 117392709057891,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "10, 0, 0",
+              "ALT SIZE": 100,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT COLOR": "0, 0, 0",
+              "ROTATION": "0, -90, 0"
+            },
+            {
+              "SIZE": 0.01,
+              "OPACITY": 0.9,
+              "TEXTURE": 117392709057891,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 8501563708,
+              "ALT POSITION": "10, 0, 0",
+              "ALT SIZE": 100,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT COLOR": "0, 0, 0",
+              "ROTATION": "0, -90, 0"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Explode/Magic/Telekinesis/woo",
+        "K_NAME": "SKILL",
+        "KEY": 15,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": "0.1, 0.1, 0.1",
+              "SPEED": 0.1,
+              "CANCEL ENEMY": false,
+              "BLOCKABLE": false,
+              "CONTINUE": true,
+              "STUN": 0,
+              "CAN KILL": false,
+              "DAMAGE": 0,
+              "K_NAME": "PROJECTILE",
+              "PROJECTILE TAG": "step1"
+            },
+            {
+              "OPACITY": 0.7,
+              "TEXTURE": 14933684610,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 5,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.85,
+              "TEXTURE": 18172046748,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "TEXTURE": 8048608283,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "OPACITY": 0.8,
+              "TEXTURE": 18527700887,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 4,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.8,
+              "TEXTURE": 18527700887,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.2,
+              "TEXTURE": 18682826321,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.5,
+              "TEXTURE": 18682835879,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.5,
+              "TEXTURE": 15603804067,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.5,
+              "TEXTURE": 15603804067,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.5,
+              "TEXTURE": 14235955225,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.5,
+              "TEXTURE": 16981055058,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.5,
+              "TEXTURE": 16981055058,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 15459014793,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 15254061120,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 123630005106717,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 123630005106717,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 25,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 123630005106717,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 25,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 87387279278055,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 25,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 126252408729220,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 25,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 126252408729220,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 15459014793,
+              "ALT COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 18118762332,
+              "ALT COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.06,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 0.5
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 18118762332,
+              "ALT COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 40,
+              "TIME": 0.06,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 0.5
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 18118762332,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 17,
+              "TIME": 0.06,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.6,
+              "OPACITY": 0.75,
+              "ALT COLOR": "115, 255, 178",
+              "COLOR": "115, 255, 178",
+              "TIME": 0.15,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Circle Glow",
+              "ALT OPACITY": 1
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Purple/Aura/Hit/Charge/Cool",
+        "K_NAME": "SKILL",
+        "KEY": 16,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": "0.1, 0.1, 0.1",
+              "SPEED": 0.1,
+              "CANCEL ENEMY": false,
+              "BLOCKABLE": false,
+              "CONTINUE": true,
+              "STUN": 0,
+              "CAN KILL": false,
+              "DAMAGE": 0,
+              "K_NAME": "PROJECTILE",
+              "PROJECTILE TAG": "step1"
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.5,
+              "TEXTURE": 18601496949,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.5,
+              "TEXTURE": 18601496949,
+              "ALT COLOR": "90, 38, 138",
+              "COLOR": "90, 38, 138",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "TEXTURE": 18449489641,
+              "ALT COLOR": "90, 38, 138",
+              "COLOR": "90, 38, 138",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "TEXTURE": 13353287190,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 15,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "138, 59, 212"
+            },
+            {
+              "SIZE": 0.5,
+              "TEXTURE": 18449256519,
+              "ALT COLOR": "138, 59, 212",
+              "COLOR": "138, 59, 212",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.7,
+              "TEXTURE": 10149702982,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.5,
+              "TEXTURE": 10149702982,
+              "ALT COLOR": "138, 59, 212",
+              "COLOR": "138, 59, 212",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.5,
+              "TEXTURE": 18527700887,
+              "ALT COLOR": "138, 59, 212",
+              "COLOR": "138, 59, 212",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.7,
+              "TEXTURE": 18527700887,
+              "ALT COLOR": "138, 59, 212",
+              "COLOR": "138, 59, 212",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.7,
+              "TEXTURE": 130498918175600,
+              "ALT COLOR": "12685367700, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.8,
+              "TEXTURE": 130498918175600,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 10,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "VISUAL TAG": "nil"
+            },
+            {
+              "SIZE": 0.5,
+              "OPACITY": 0.742,
+              "TEXTURE": 130498918175600,
+              "ALT OPACITY": 1,
+              "ALT SIZE": 14,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "VISUAL TAG": "nil"
+            },
+            {
+              "SIZE": 0.5,
+              "TEXTURE": 18527700887,
+              "ALT COLOR": "138, 59, 212",
+              "COLOR": "138, 59, 212",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 7,
+              "ALT SIZE": 4,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "360 Wind"
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Gojo hit? more like melee hit",
+        "K_NAME": "SKILL",
+        "KEY": 17,
+        "DATA": {
+          "Line": [
+            {
+              "DAMAGE": 0,
+              "SPEED": 0.1,
+              "CAN KILL": false,
+              "BLOCKABLE": false,
+              "CONTINUE": true,
+              "STUN": 0,
+              "CANCEL ENEMY": false,
+              "SIZE": "0.1, 0.1, 0.1",
+              "K_NAME": "PROJECTILE",
+              "PROJECTILE TAG": "step1"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.9,
+              "TEXTURE": 18651395942,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.9,
+              "TEXTURE": 18651395942,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 22,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.9,
+              "TEXTURE": 18651395942,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 3,
+              "TEXTURE": 15253672721,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 0,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 15253672721,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 0,
+              "TIME": 0.14,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 18652410427,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.12,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.5,
+              "TEXTURE": 18652410427,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.12,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.5,
+              "TEXTURE": 18651395942,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 18684240288,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 18684240288,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "TEXTURE": 18684240288,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 18684145757,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 18684145757,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 15,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 18651438307,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 18651438307,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 10,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.25,
+              "OPACITY": 0.8,
+              "TEXTURE": 18652132265,
+              "ALT OPACITY": 1,
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 20,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "step1",
+              "EFFECT": "Billboard"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "wind/mesh spiral/woosh idk im sorreh",
+        "K_NAME": "SKILL",
+        "KEY": 18,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 12626696979,
+              "ALT ROTATION": "0, 160, 0",
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "0, 10, 0",
+              "ALT SIZE": 50,
+              "TIME": 0.8,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "EASING STYLE": "Cubic",
+              "ROTATION": "0, 90, -89.787"
+            },
+            {
+              "SIZE": 0.02,
+              "OPACITY": 0.6,
+              "TEXTURE": 117392709057891,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Cubic",
+              "ALT SIZE": 40,
+              "TIME": 0.6,
+              "ALT POSITION": "17, 0, 0",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "0.027, 90.922, 178.377"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "POSITION": "0, -2.75, 0",
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.6,
+              "EASING STYLE": "Quad",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "POSITION": "0, -2.75, 0",
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 3,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring",
+              "EASING STYLE": "Quad",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "POSITION": "0, -2.75, 0",
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 6,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring",
+              "EASING STYLE": "Quad",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT ROTATION": "90, 0, 0",
+              "POSITION": "0, -2.75, 0",
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 9,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring",
+              "EASING STYLE": "Quad",
+              "ROTATION": "90, 0, 0"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Uppercit/Kick/Punch/Wind/Mesh",
+        "K_NAME": "SKILL",
+        "KEY": 19,
+        "DATA": {
+          "Line": [
+            {
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "0, 0.1, 0",
+              "EASING STYLE": "Sine",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.6,
+              "TEXTURE": 117392709057891,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Sine",
+              "ALT SIZE": 21,
+              "TIME": 0.6,
+              "ALT POSITION": "0, 0.1, 0",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "-10.273, -91.121, -90.168"
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.8,
+              "TEXTURE": 89274145980414,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Sine",
+              "ALT SIZE": 21,
+              "TIME": 0.6,
+              "ALT POSITION": "0, 0.1, 0",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "-10.273, -91.121, -90.168"
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.4,
+              "TEXTURE": 89274145980414,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Sine",
+              "ALT SIZE": 21,
+              "TIME": 0.4,
+              "ALT POSITION": "0, 0.1, 0",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ROTATION": "-10.273, -91.121, -90.168"
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.85,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4920625565,
+              "ALT ROTATION": "0, 180, 0",
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Cubic",
+              "ALT SIZE": 70,
+              "TIME": 0.35,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT POSITION": "0, 0.1, 0"
+            },
+            {
+              "SIZE": 0.2,
+              "ALT OPACITY": 1,
+              "AMOUNT": 514529158,
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Cubic",
+              "ALT SIZE": 100,
+              "TIME": 0.05,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT POSITION": "0, 0.1, 0"
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.5,
+              "TEXTURE": 115035058739369,
+              "ALT OPACITY": 1,
+              "AMOUNT": 97824552785350,
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Cubic",
+              "ALT SIZE": 70,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT POSITION": "0, 0.1, 0",
+              "ROTATION": "0.164, -1.15, -9.355"
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.5,
+              "TEXTURE": 115035058739369,
+              "ALT OPACITY": 1,
+              "AMOUNT": 97824552785350,
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Cubic",
+              "ALT SIZE": 70,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT POSITION": "0, 0.1, 0",
+              "ROTATION": "0.164, -1.15, -9.355"
+            },
+            {
+              "SIZE": 0.2,
+              "OPACITY": 0.5,
+              "TEXTURE": 115035058739369,
+              "ALT OPACITY": 1,
+              "AMOUNT": 97824552785350,
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Cubic",
+              "ALT SIZE": 90,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT POSITION": "0, 0.1, 0",
+              "ROTATION": "0.164, -1.15, -9.355"
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Simple wind/punch",
+        "K_NAME": "SKILL",
+        "KEY": 20,
+        "DATA": {
+          "Line": [
+            {
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh"
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.7,
+              "TEXTURE": 125982167696096,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "10, 0, 0",
+              "ALT SIZE": 13,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "EASING STYLE": "Sine",
+              "ROTATION": "0, -90, 0"
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.1,
+              "TEXTURE": 110291038997374,
+              "ALT OPACITY": 1,
+              "AMOUNT": 8501563708,
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "10, 0, 0",
+              "ALT SIZE": 13,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "EASING STYLE": "Cubic",
+              "ROTATION": "0, -90, 0"
+            },
+            {
+              "SIZE": 0.05,
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 4920625565,
+              "ALT ROTATION": "0, 160, 0",
+              "POSITION": "0, 0, 14",
+              "EASING DIRECTION": "Out",
+              "ALT POSITION": "0, 0, -14",
+              "ALT SIZE": 40,
+              "TIME": 0.7,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "EASING STYLE": "Cubic",
+              "ROTATION": "90, 0, 0"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Speelines/Vanish/YES",
+        "K_NAME": "SKILL",
+        "KEY": 21,
+        "DATA": {
+          "Line": [
+            {
+              "K_NAME": "SFX",
+              "ID": 9118159096,
+              "START": 0.7,
+              "SPEED": 1.2
+            },
+            {
+              "TIME": 0.4,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 7531470935,
+              "ALT OPACITY": 1,
+              "POSITION": "0, 1, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 40,
+              "TIME": 0.25,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "nil",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 18461978474,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "POSITION": "0, 1, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.3,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "nil",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 18461978474,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "POSITION": "0, 1, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 50,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "nil",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 18461978474,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 45,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "nil",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 18461978474,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "POSITION": "0, 1, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 55,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "nil",
+              "EFFECT": "Billboard"
+            },
+            {
+              "SIZE": 0.1,
+              "TEXTURE": 7531470935,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 0",
+              "VISUAL TAG": "nil",
+              "ALT SIZE": 25,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "nil",
+              "EFFECT": "Billboard",
+              "ALT COLOR": "0, 0, 0"
+            },
+            {
+              "OPACITY": 0.95,
+              "ALT OPACITY": 1,
+              "AMOUNT": 3,
+              "ALT ROTATION": "90, 0, 0",
+              "POSITION": "0, -2.7, 0",
+              "ALT POSITION": "0, 0.2, 0",
+              "ALT SIZE": 5,
+              "TIME": 0.7,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "TIME": 0.4,
+              "K_NAME": "WAIT"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Flipbook",
+        "K_NAME": "SKILL",
+        "KEY": 22,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": "0.1, 0.1, 0.1",
+              "SPEED": 0.1,
+              "CANCEL ENEMY": false,
+              "BLOCKABLE": false,
+              "CONTINUE": true,
+              "STUN": 0,
+              "CAN KILL": false,
+              "DAMAGE": 0,
+              "K_NAME": "PROJECTILE",
+              "PROJECTILE TAG": "FLIPIT"
+            },
+            {
+              "SIZE": 3.5,
+              "OPACITY": 1,
+              "TEXTURE": 135662805474589,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 135662805474589,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 111326285806034,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 98953390950922,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 81543140922854,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 110344617110880,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 116750110015796,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 87070248046146,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 135171177811513,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 80813067768382,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 109829953378133,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 106132299965047,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 76529530834912,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 108119979042120,
+              "ALT OPACITY": 0.5,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "OPACITY": 0.5,
+              "TEXTURE": 106119093402415,
+              "ALT OPACITY": 1,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "PROJECTILE TAG": "FLIPIT",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Explosion monkeyjjs yes",
+        "K_NAME": "SKILL",
+        "KEY": 23,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": 2,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "SIZE": 5,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "AMOUNT": 3,
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Energy Sparks"
+            },
+            {
+              "SIZE": 2,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "AMOUNT": 6,
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Energy Sparks"
+            },
+            {
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "POSITION": "0, 0.1, 0",
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "AMOUNT": 0.01,
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "AMOUNT": 0.01,
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "AMOUNT": 0.01,
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "AMOUNT": 0.01,
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "AMOUNT": 0.01,
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "AMOUNT": 0.01,
+              "POSITION": "0, 0.1, 0",
+              "ALT POSITION": "0, 0.1, 0",
+              "TIME": 0.5,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "255, 84, 46",
+              "POSITION": "0, 0.1, 0",
+              "ALT POSITION": "0, 0.1, 0",
+              "ALT SIZE": 2,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Star"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Kick Foward",
+        "K_NAME": "SKILL",
+        "KEY": 24,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": 5,
+              "ALT POSITION": "0, 0, 10",
+              "ALT SIZE": 0,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Beam"
+            },
+            {
+              "AMOUNT": 0.03,
+              "ALT POSITION": "0, 0, -10",
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mass Hit"
+            },
+            {
+              "ALT OPACITY": 1,
+              "AMOUNT": 0.03,
+              "ALT POSITION": "0, 0, -10",
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mass Hit"
+            },
+            {
+              "ALT OPACITY": 1,
+              "AMOUNT": 0.03,
+              "ALT POSITION": "0, 0, -10",
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mass Hit"
+            },
+            {
+              "OPACITY": 0.95,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT POSITION": "0, 0, -10",
+              "ALT SIZE": 3,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring"
+            },
+            {
+              "OPACITY": 0.95,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT POSITION": "0, 0, -15",
+              "ALT SIZE": 2.5,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring"
+            },
+            {
+              "OPACITY": 0.95,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT POSITION": "0, 0, -8",
+              "ALT SIZE": 3,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring"
+            },
+            {
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 2,
+              "ALT POSITION": "0, 0, -6",
+              "ALT SIZE": 3,
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring"
+            },
+            {
+              "AMOUNT": 0.05,
+              "POSITION": "0, 0, 5",
+              "ALT POSITION": "0, 0, 0.1",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "AMOUNT": 0.05,
+              "POSITION": "0, 0, 5",
+              "ALT POSITION": "0, 0, 0.1",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "AMOUNT": 0.05,
+              "POSITION": "0, 0, 5",
+              "ALT POSITION": "0, 0, 0.1",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "AMOUNT": 0.05,
+              "POSITION": "0, 0, 5",
+              "ALT POSITION": "0, 0, 0.1",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "AMOUNT": 0.05,
+              "POSITION": "0, 0, 5",
+              "ALT POSITION": "0, 0, 0.1",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            },
+            {
+              "AMOUNT": 0.05,
+              "POSITION": "0, 0, 5",
+              "ALT POSITION": "0, 0, 0.1",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Clash"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Lapse Blue MAX",
+        "K_NAME": "SKILL",
+        "KEY": 25,
+        "DATA": {
+          "Line": [
+            {
+              "SPEED": 0.001,
+              "K_NAME": "SKILL",
+              "START": 3.8,
+              "MOVE": "Dismantle"
+            },
+            {
+              "PREVIEW": [
+                0,
+                1.7333333492279053
+              ],
+              "K_NAME": "ANIM",
+              "ANIM_USE": [
+                1,
+                4
+              ]
+            },
+            {
+              "SIZE": 10,
+              "ALT COLOR": "0, 0, 255",
+              "COLOR": "0, 0, 255",
+              "POSITION": "0, 0, 20",
+              "EASING DIRECTION": "Out",
+              "ALT SIZE": 0,
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Sphere",
+              "EASING STYLE": "Quad"
+            },
+            {
+              "ALT OPACITY": 0.9,
+              "COLOR": "0, 0, 255",
+              "POSITION": "0, 0, 20",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Melee Trail",
+              "ALT COLOR": "0, 0, 255"
+            },
+            {
+              "ALT OPACITY": 0.5,
+              "COLOR": "0, 0, 255",
+              "POSITION": "0, 0, 20",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Melee Trail",
+              "ALT COLOR": "250, 250, 255"
+            },
+            {
+              "SIZE": 0.1,
+              "OPACITY": 0.9,
+              "ALT OPACITY": 1,
+              "AMOUNT": 5,
+              "POSITION": "0, 0, 20",
+              "EASING DIRECTION": "Out",
+              "ALT SIZE": 10,
+              "TIME": 0.2,
+              "K_NAME": "VISUAL",
+              "EFFECT": "360 Wind",
+              "EASING STYLE": "Quad"
+            },
+            {
+              "SIZE": 2,
+              "OPACITY": 0.5,
+              "ALT OPACITY": 1,
+              "POSITION": "0, 0, 20",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Circle Glow"
+            },
+            {
+              "SIZE": 2,
+              "ALT OPACITY": 1,
+              "COLOR": "0, 0, 255",
+              "POSITION": "0, 0, 20",
+              "TIME": 0.1,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Circle Glow",
+              "ALT COLOR": "0, 0, 255"
+            },
+            {
+              "SIZE": 10,
+              "ALT COLOR": "0, 0, 255",
+              "COLOR": "0, 0, 255",
+              "POSITION": "0, 0, -20",
+              "TIME": 0.05,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Cursed Energy"
+            },
+            {
+              "BLOCKABLE": false,
+              "STUN ANIM": true,
+              "PREVIEW": [
+                0,
+                15
+              ],
+              "DEBREE": 3,
+              "POSITION": "0, 0, 20",
+              "ATTACK TYPE": "Swarm",
+              "K_NAME": "HITBOX"
+            },
+            {
+              "TIME": 0.1,
+              "K_NAME": "WAIT"
+            },
+            {
+              "LOOP BACK": 10,
+              "LOOP AMOUNT": 25,
+              "K_NAME": "LOOP"
+            },
+            {
+              "K_NAME": "SKILL",
+              "MOVE": "Cancel"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Divergent Fist",
+        "K_NAME": "SKILL",
+        "KEY": 26,
+        "DATA": {
+          "Req": [],
+          "Line": [
+            {
+              "K_NAME": "STATE",
+              "CANCEL ON END": true,
+              "TIME": 0.9
+            },
+            {
+              "PREVIEW": [
+                0,
+                1.0045918367346938
+              ],
+              "K_NAME": "ANIM",
+              "ANIM_USE": [
+                2,
+                4
+              ]
+            },
+            {
+              "ALT COLOR": "54, 97, 136",
+              "COLOR": "85, 170, 255",
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "BODY PART": "Right Arm",
+              "EFFECT": "Cursed Energy"
+            },
+            {
+              "OPACITY": 0.95,
+              "ALT OPACITY": 1,
+              "AMOUNT": 5,
+              "ALT ROTATION": "90, 0, 0",
+              "POSITION": "0, -2.7, 0",
+              "ALT SIZE": 3,
+              "TIME": 0.6,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Wind Ring",
+              "ROTATION": "90, 0, 0"
+            },
+            {
+              "TIME": 0.45,
+              "K_NAME": "WAIT"
+            },
+            {
+              "DAMAGE": 14,
+              "SINGLE TARGET": false,
+              "PREVIEW": [
+                0,
+                15
+              ],
+              "STUN": 1.5,
+              "POSITION": "0, 0, 3",
+              "BRANCH TARGET": "Hit",
+              "SIZE": "5, 5, 5",
+              "K_NAME": "HITBOX",
+              "BRANCH": "Ai",
+              "STUN ANIM": true
+            },
+            {
+              "TIME": 0.25,
+              "K_NAME": "WAIT"
+            },
+            {
+              "ALT COLOR": "54, 97, 136",
+              "COLOR": "85, 170, 255",
+              "POSITION": "0, 0, 5",
+              "TIME": 0.4,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Burst",
+              "ALT OPACITY": 1
+            },
+            {
+              "DAMAGE": 7,
+              "SINGLE TARGET": false,
+              "BLOCKABLE": false,
+              "PREVIEW": [
+                0,
+                15
+              ],
+              "STUN": 0.75,
+              "POSITION": "0, 0, 5",
+              "STUN ANIM": true,
+              "SIZE": "9, 9, 9",
+              "K_NAME": "HITBOX"
+            },
+            {
+              "TIME": 0.2,
+              "K_NAME": "WAIT"
+            }
+          ],
+          "Prop": [],
+          "Branch": {
+            "Ai": {
+              "Line": [
+                {
+                  "POSITION": "0, -2, 0",
+                  "BODY PART": "Right Arm",
+                  "ROTATION": "90, 180, 40",
+                  "LAST HIT": 1,
+                  "TIME": 0.2,
+                  "BODY PART2": "Torso",
+                  "K_NAME": "GRAB"
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "54, 97, 136",
+                  "COLOR": "85, 170, 255",
+                  "AMOUNT": 0.03,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 1,
+                  "TIME": 0.5,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, -1",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Mass Hit",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 0
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "255, 255, 255",
+                  "COLOR": "255, 255, 255",
+                  "AMOUNT": 0.03,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 1,
+                  "TIME": 0.5,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, -1",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Mass Hit",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 0
+                },
+                {
+                  "TIME": 0.25,
+                  "K_NAME": "WAIT"
+                },
+                {
+                  "RELATIVE FROM BRANCH": false,
+                  "TRACK": false,
+                  "TIME": 0.3,
+                  "TRUE RAGDOLL": false,
+                  "FORCE": "0, 0, 30",
+                  "RAGDOLL": 0,
+                  "K_NAME": "VELO",
+                  "LAST HIT": 1,
+                  "FADE": false
+                },
+                {
+                  "K_NAME": "ANIM",
+                  "PREVIEW": [
+                    2.3010204081632653,
+                    2.5
+                  ],
+                  "FADE IN": 0.1,
+                  "FADE OUT": 0,
+                  "LAST HIT": 1,
+                  "SPEED": 0.5,
+                  "LOOPED": false,
+                  "ANIM_USE": [
+                    5,
+                    5
+                  ]
+                },
+                {
+                  "TIME": 0.6,
+                  "K_NAME": "WAIT"
+                },
+                {
+                  "TIME": 0.65,
+                  "K_NAME": "WAIT"
+                }
+              ],
+              "Req": []
+            },
+            "Hit": {
+              "Line": [
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "85, 255, 255",
+                  "COLOR": "85, 255, 255",
+                  "AMOUNT": 10,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 1,
+                  "TIME": 0.1,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Beams",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 1
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0.9,
+                  "TEXTURE": 0,
+                  "ALT OPACITY": 1,
+                  "COLOR": "255, 255, 255",
+                  "AMOUNT": 8,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 1,
+                  "TIME": 0.25,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "360 Wind",
+                  "RUN ON SERVER": false,
+                  "ALT COLOR": "255, 255, 255"
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0.9,
+                  "TEXTURE": 0,
+                  "ALT OPACITY": 1,
+                  "COLOR": "255, 255, 255",
+                  "AMOUNT": 4,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 1,
+                  "TIME": 0.3,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "360 Wind",
+                  "RUN ON SERVER": false,
+                  "ALT COLOR": "255, 255, 255"
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0.9,
+                  "TEXTURE": 0,
+                  "ALT OPACITY": 1,
+                  "COLOR": "255, 255, 255",
+                  "AMOUNT": 3,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 1,
+                  "TIME": 0.4,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "360 Wind",
+                  "RUN ON SERVER": false,
+                  "ALT COLOR": "255, 255, 255"
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "85, 255, 255",
+                  "COLOR": "85, 255, 255",
+                  "AMOUNT": 10,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 2,
+                  "TIME": 0.3,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Energy Sparks",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 0
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "85, 255, 255",
+                  "COLOR": "85, 255, 255",
+                  "AMOUNT": 5,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 2,
+                  "TIME": 0.45,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Energy Sparks",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 0
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "85, 255, 255",
+                  "COLOR": "85, 255, 255",
+                  "AMOUNT": 1,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 1,
+                  "TIME": 0.15,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Circle Glow",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 1
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "85, 255, 255",
+                  "COLOR": "85, 255, 255",
+                  "AMOUNT": 1,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 4,
+                  "TIME": 0.1,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Cursed Energy",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 0
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "85, 255, 255",
+                  "COLOR": "85, 255, 255",
+                  "AMOUNT": 1,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 4,
+                  "TIME": 0.2,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Cursed Energy",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 0
+                },
+                {
+                  "SIZE": 1,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 1,
+                  "TEXTURE": 0,
+                  "ALT COLOR": "85, 255, 255",
+                  "COLOR": "85, 255, 255",
+                  "AMOUNT": 1,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 0,
+                  "TIME": 0.3,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Star",
+                  "RUN ON SERVER": false,
+                  "ALT OPACITY": 0
+                },
+                {
+                  "SIZE": 8,
+                  "RELATIVE FROM BRANCH": false,
+                  "CAN COLLIDE": false,
+                  "OPACITY": 0,
+                  "TEXTURE": 7216849325,
+                  "ALT OPACITY": 1,
+                  "COLOR": "255, 255, 255",
+                  "AMOUNT": 1,
+                  "ALT ROTATION": "0, 0, 0",
+                  "POSITION": "0, 0, 0",
+                  "EASING DIRECTION": "In",
+                  "EASING STYLE": "Linear",
+                  "ALT SIZE": 0,
+                  "TIME": 1,
+                  "CANCEL ON INTERRUPT": false,
+                  "ALT POSITION": "0, 0, 0",
+                  "K_NAME": "VISUAL",
+                  "BODY PART": "HumanoidRootPart",
+                  "ROTATION": "0, 0, 0",
+                  "LAST HIT": -1,
+                  "EFFECT": "Billboard",
+                  "RUN ON SERVER": false,
+                  "ALT COLOR": "255, 255, 255"
+                },
+                {
+                  "SPEED": 1.5,
+                  "VOLUME": 0.4,
+                  "GLOBAL": false,
+                  "K_NAME": "SFX",
+                  "ID": 5795505380,
+                  "START": 0,
+                  "CANCEL": false,
+                  "END": 500
+                }
+              ],
+              "Req": []
+            }
+          }
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Fireball",
+        "K_NAME": "SKILL",
+        "KEY": 27,
+        "COOLDOWN": 0.15,
+        "DATA": null
+      },
+      {
+        "ADD": false,
+        "NAME": "Hit Effect",
+        "K_NAME": "SKILL",
+        "KEY": 28,
+        "COOLDOWN": 0.15,
+        "DATA": null
+      },
+      {
+        "ADD": false,
+        "NAME": "Ground Crack",
+        "K_NAME": "SKILL",
+        "KEY": 29,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": 15,
+              "OPACITY": 0.9,
+              "TEXTURE": 126309199940282,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 101545907173523,
+              "POSITION": "0, -2.98, 0",
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Quad",
+              "TIME": 5,
+              "ALT POSITION": "0, 2.98, 0",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 15,
+              "OPACITY": 0.9,
+              "TEXTURE": 16055618388,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 101545907173523,
+              "POSITION": "0, -2.98, 0",
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Quad",
+              "TIME": 5,
+              "ALT POSITION": "0, 2.98, 0",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 15,
+              "OPACITY": 0.9,
+              "TEXTURE": 120834811240286,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 101545907173523,
+              "POSITION": "0, -2.98, 0",
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Quad",
+              "TIME": 5,
+              "ALT POSITION": "0, 2.98, 0",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT OPACITY": 1
+            },
+            {
+              "SIZE": 15,
+              "OPACITY": 0.9,
+              "TEXTURE": 100487883950980,
+              "ALT COLOR": "0, 0, 0",
+              "COLOR": "0, 0, 0",
+              "AMOUNT": 101545907173523,
+              "POSITION": "0, -2.98, 0",
+              "EASING DIRECTION": "Out",
+              "EASING STYLE": "Quad",
+              "TIME": 5,
+              "ALT POSITION": "0, 2.98, 0",
+              "K_NAME": "VISUAL",
+              "EFFECT": "Mesh",
+              "ALT OPACITY": 1
+            }
+          ],
+          "Prop": [],
+          "Req": []
+        },
+        "COOLDOWN": 0.15
+      },
+      {
+        "ADD": false,
+        "NAME": "Flipbook",
+        "K_NAME": "SKILL",
+        "KEY": 30,
+        "DATA": {
+          "Line": [
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 129813048211429,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 120892312220923,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 91335555730940,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 131681252474777,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 96262265127917,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 139225065517046,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 110931857526560,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 75764175683231,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 123622977679250,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 93659171188441,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 79892634637052,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 106119093402415,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 106119093402415,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 106119093402415,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            },
+            {
+              "SIZE": 3.5,
+              "TEXTURE": 106119093402415,
+              "TIME": 0.03,
+              "K_NAME": "VISUAL",
+              "EFFECT": "Billboard"
+            },
+            {
+              "TIME": 0.03,
+              "K_NAME": "WAIT"
+            }
+          ],
+          "Req": [],
+          "Prop": []
+        },
+        "COOLDOWN": 0.15
+      }
+    ]
+  }
+]
